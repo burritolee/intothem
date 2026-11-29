@@ -3,6 +3,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "히브리서의 두 가지 메시지",
+    featureTitle: "히브리서의 두 가지 메시지",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "예수 그리스도의 탁월하심과 핍박 속에서 믿음을 지키라는 권면, 히브리서의 두 중심 주제를 살펴봅니다.",
+    storySummary: "유대교의 율법과 전통에 익숙한 성도들에게 히브리서가 전하는 예수님의 탁월하심과 인내의 권면을 함께 읽습니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-06.html",
+    storyId: "story-hebrews-two-messages",
+    leadParagraphs: [
+      "히브리서 저자가 강조하는 두 가지 핵심을 함께 살펴봅니다.",
+      "첫째, 유대교에서 중요하게 여기는 어떤 것보다 예수 그리스도께서 탁월하고 위대하신 분이라는 것입니다.",
+      "둘째, 핍박 속에서 유대교로 돌아가려는 성도들에게 믿음 안에 굳게 서서 인내하라는 권면입니다.",
+      "히브리서를 읽으며 유대교의 율법과 전통도 함께 공부하려고 합니다.",
+      "다음에 펼칠 히브리서 1장 1–3절을 먼저 읽고 받은 은혜를 나누어 주세요."
+    ]
+  },
+  {
     "title": "히브리서를 함께 살펴보며",
     "featureTitle": "히브리서를 함께 살펴보며",
     "category": "제프리 장로님의 매일묵상",
