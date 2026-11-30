@@ -3,6 +3,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "아들로 말씀하신 하나님",
+    featureTitle: "아들로 말씀하신 하나님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "선지자들을 통해 말씀하시던 하나님께서 마지막에는 아들을 통해 말씀하셨습니다. 히브리서 1장 1–2절을 묵상합니다.",
+    storySummary: "하나님의 약속과 예수 그리스도의 오심, 만유의 후사이자 창조주이신 아들을 히브리서 1장 1–2절에서 살펴봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-07.html",
+    storyId: "story-hebrews-by-son",
+    leadParagraphs: [
+      "히브리서는 소개나 인사 없이 하나님께서 선지자들을 통해 말씀하셨다는 이야기로 시작합니다.",
+      "하나님은 아브라함을 부르신 뒤에도 여러 선지자를 보내셔서 이스라엘 백성에게 거듭 말씀하셨습니다.",
+      "때가 되어 약속하신 메시아, 곧 하나님의 아들을 보내셨습니다.",
+      "히브리서는 그 아들을 만유의 후사이자 만물을 지으신 분으로 소개합니다.",
+      "히브리서 1장 1–2절을 읽고, 다음에는 3절을 함께 묵상합니다."
+    ]
+  },
+  {
     title: "히브리서의 두 가지 메시지",
     featureTitle: "히브리서의 두 가지 메시지",
     category: "제프리 장로님의 매일묵상",
