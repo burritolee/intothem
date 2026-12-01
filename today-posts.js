@@ -3,6 +3,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "하나님의 영광의 광채",
+    featureTitle: "하나님의 영광의 광채",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 3절에서 하나님의 영광의 광채이자 본체의 형상이신 예수 그리스도를 묵상합니다.",
+    storySummary: "구원의 기회와 심판의 날 사이에 사는 우리에게, 히브리서 1장 3절은 하나님의 영광을 드러내시는 아들을 소개합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-08.html",
+    storyId: "story-hebrews-radiance",
+    leadParagraphs: [
+      "히브리서 1장 3절은 예수 그리스도를 하나님의 영광의 광채이자 본체의 형상으로 묘사합니다.",
+      "하나님께서 아들을 통해 말씀하신 마지막 때, 우리는 구원의 기회와 심판의 날 사이에 살아갑니다.",
+      "영광의 광채는 어떤 피조물도 스스로 지닐 수 없는 거룩한 빛입니다.",
+      "예수님을 통해 보이지 않는 하나님 아버지의 모습을 생각합니다.",
+      "다음에는 히브리서 1장 3절 후반부를 함께 묵상합니다."
+    ]
+  },
+  {
     title: "아들로 말씀하신 하나님",
     featureTitle: "아들로 말씀하신 하나님",
     category: "제프리 장로님의 매일묵상",
