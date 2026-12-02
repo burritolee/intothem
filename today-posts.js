@@ -3,6 +3,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "만물을 붙드시는 예수님",
+    featureTitle: "만물을 붙드시는 예수님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 3절에서 능력의 말씀으로 만물을 붙드시는 예수님을 묵상합니다.",
+    storySummary: "우주 만물을 말씀으로 붙드시는 예수님을 생각하며, 마지막 날에도 그분이 우리의 구원자이심을 기억합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-09.html",
+    storyId: "story-hebrews-sustains-all",
+    leadParagraphs: [
+      "히브리서 기자는 예수님께서 능력의 말씀으로 만물을 붙드신다고 기록합니다.",
+      "우주 만물의 질서를 생각하며 그 말씀의 뜻을 묵상합니다.",
+      "베드로후서 3장 10절의 말씀은 마지막 날의 모습을 떠올리게 합니다.",
+      "하나님의 사람들에게는 주님과 함께할 기쁨의 날에 대한 약속이 위로가 됩니다.",
+      "다음에는 히브리서 1장 3절에 기록된 예수님의 두 번째 일을 함께 살펴봅니다."
+    ]
+  },
+  {
     title: "하나님의 영광의 광채",
     featureTitle: "하나님의 영광의 광채",
     category: "제프리 장로님의 매일묵상",
