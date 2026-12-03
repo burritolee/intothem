@@ -3,6 +3,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "죄를 정결하게 하신 예수님",
+    featureTitle: "죄를 정결하게 하신 예수님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 3절에서 저와 여러분의 죄를 정결하게 하신 예수님의 은혜를 묵상합니다.",
+    storySummary: "우주 만물을 말씀으로 붙드시는 예수님께서 우리의 죄도 정결하게 하셨다는 말씀 앞에서 죄 사함의 은혜를 생각합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-10.html",
+    storyId: "story-hebrews-purification",
+    leadParagraphs: [
+      "하나님의 영광의 광채이신 예수님, 하나님의 완벽한 형상이신 예수님.",
+      "그분은 우주 만물을 말씀으로 붙드시며 저와 여러분의 죄도 정결하게 하셨습니다.",
+      "“나도…?”를 생각하면 “왜…?”라는 질문이 떠오릅니다.",
+      "죄 사함은 완전히 하나님의 주권적 은혜 덕분이라는 고백을 하지 않을 수 없습니다.",
+      "다음은 히브리서 1장 3절에서 예수님께서 하신 세 번째 일을 읽고 받은 은혜를 나누기 바랍니다."
+    ]
+  },
+  {
     title: "만물을 붙드시는 예수님",
     featureTitle: "만물을 붙드시는 예수님",
     category: "제프리 장로님의 매일묵상",
