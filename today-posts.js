@@ -3,6 +3,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "하나님의 우편에 앉으신 예수님",
+    featureTitle: "하나님의 우편에 앉으신 예수님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "승천하신 예수님께서 하나님 아버지의 보좌 우편에 앉으셨다는 말씀을 묵상합니다.",
+    storySummary: "하나님의 우편에 앉으신 예수님의 권위와 완성된 구속의 사역을 생각하며 대강절의 감사를 나눕니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-11.html",
+    storyId: "story-hebrews-right-hand",
+    leadParagraphs: [
+      "예수님께서 친히 사람으로 이 땅에 오셔서 우리의 죄를 정결케 하셨습니다.",
+      "승천하신 예수님은 하나님 아버지께서 앉으신 보좌의 우편에 앉으셨습니다.",
+      "하나님의 우편에 앉으셨다는 묘사는 두 가지 함의가 있습니다.",
+      "첫째는 지고하신 하나님 아버지 외에 가장 고귀한 권위와 존엄을 상징합니다.",
+      "두 번째 함의는 예수님께서 행하신 구속 곧 죄 사함의 사역이 완벽하게 끝났다는 뜻입니다."
+    ]
+  },
+  {
     title: "죄를 정결하게 하신 예수님",
     featureTitle: "죄를 정결하게 하신 예수님",
     category: "제프리 장로님의 매일묵상",
