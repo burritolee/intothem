@@ -1,5 +1,12 @@
 (() => {
-  const posts = window.INTOTHEM_TODAY_POSTS || [];
+  const publishedTime = (post) => {
+    const time = Date.parse(post.publishedAt || "");
+    return Number.isFinite(time) ? time : 0;
+  };
+  const posts = (window.INTOTHEM_TODAY_POSTS || [])
+    .map((post, index) => ({ post, index }))
+    .sort((a, b) => publishedTime(b.post) - publishedTime(a.post) || a.index - b.index)
+    .map(({ post }) => post);
   const latest = posts[0];
   if (!latest) return;
   const previousInSeries = latest.series
@@ -96,6 +103,15 @@
           item.remove();
         }
       });
+    }
+    // 같은 storyId의 기존 카드가 재사용되어도 새 기사의 사진을 보여 줍니다.
+    const imageSource = latest.storyImage || (latest.series === "jeffrey-meditation"
+      ? "assets/intothem-today-meditation-photo-line.png"
+      : null);
+    const storyImage = story.querySelector(".story-figure img");
+    if (imageSource && storyImage) {
+      storyImage.src = imageSource;
+      storyImage.alt = latest.storyImageAlt || latest.title;
     }
     const latestNav = document.getElementById("latest-nav");
     if (latestNav) {

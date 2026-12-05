@@ -10,3 +10,10 @@
 - 사용자가 배포를 요청하면 배포 직전에 필요한 테스트를 완료하고, 테스트가 통과한 변경만 GitHub와 Vercel에 반영한다.
 - 긴급 수정이나 사소한 문구 변경도 위 원칙의 예외로 취급하지 않는다.
 
+## 인투뎀 투데이 기사 등록
+
+- 새 기사를 추가하는 작업에는 `today-posts.js`의 기사 기록도 반드시 포함한다. HTML 파일만 추가하고 끝내지 않는다.
+- 새 기록에는 시간대가 포함된 ISO 8601 `publishedAt`, `title`, 신문 첫 표제용 `featureTitle`, `category`, `series`, `summary`, `storyImage`, `storyImageAlt`, `href`, `storyId`, `leadParagraphs`를 적는다. `storyId`는 기사마다 고유하게 정한다.
+- 홈페이지 인투뎀 투데이 배너와 신문 첫 표제는 `today-headlines.js`가 발행일이 가장 늦은 기록으로 자동 갱신한다. 기사 등록 시 별도 요청을 기다리지 말고 두 화면의 표제, 사진, 링크를 확인한다.
+- 날짜가 없는 예전 기록은 기존 배열 순서를 유지한다. 새 기사에는 반드시 `publishedAt`을 적어 최신 기사 선택이 누락되지 않게 한다.
+
