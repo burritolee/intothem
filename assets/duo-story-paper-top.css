@@ -1,0 +1,106 @@
+.sheet {
+  overflow: hidden;
+  background-color: #f0f1f0;
+  background-image: url("duo-story-paper-rough.png");
+  background-position: right center;
+  background-size: calc(100% + 90px) 100%;
+  background-repeat: no-repeat;
+}
+
+/* Keep the original punched edge at its natural size, rotated across the top. */
+.sheet::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 70px;
+  height: 1500px;
+  background: #0e0e0e url("duo-story-paper-rough.png") left top / 1049px 1500px no-repeat;
+  transform-origin: top left;
+  transform: translateX(1500px) rotate(90deg);
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .sheet {
+    padding-top: 80px;
+    padding-left: 9%;
+  }
+
+  .sheet::before {
+    background-color: #f0eee8;
+  }
+
+  body.story-one {
+    display: block;
+    background: #f0eee8;
+  }
+
+  body.story-one .paper-shell {
+    width: 100%;
+    aspect-ratio: auto;
+  }
+
+  body.story-one .sheet {
+    height: auto;
+    min-height: 100vh;
+    padding: 80px 9% 12%;
+  }
+
+  body.story-one .page-head,
+  body.story-one .story-row,
+  body.story-one .page-foot {
+    position: static;
+  }
+
+  body.story-one .page-head {
+    margin: 0 0 8%;
+  }
+
+  body.story-one h1 {
+    font-size: clamp(23px, 6vw, 36px);
+  }
+
+  body.story-one .story-row,
+  body.story-one .story-row--right {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5%;
+    height: auto;
+    margin: 0 0 11%;
+  }
+
+  body.story-one .story-row--right .photo-print,
+  body.story-one .story-row--right .story-space {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  body.story-one .photo-print {
+    width: 73%;
+    align-self: flex-start;
+  }
+
+  body.story-one .story-row--right .photo-print {
+    align-self: flex-end;
+  }
+
+  body.story-one .story-copy {
+    padding-top: 5%;
+    font-size: clamp(14px, 3.5vw, 19px);
+    line-height: 1.5;
+  }
+
+  body.story-one .page-foot {
+    margin-top: 12%;
+  }
+
+  body.story-one .page-foot a {
+    font-size: clamp(13px, 3.3vw, 19px);
+  }
+
+  body.story-one .page-count {
+    font-size: clamp(11px, 2.5vw, 15px);
+  }
+}

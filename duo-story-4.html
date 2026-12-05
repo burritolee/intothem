@@ -7,87 +7,104 @@
   <title>둘이 만드는 이야기 4. | 인투뎀 투데이</title>
   <link rel="preload" href="assets/YoonChildfundkoreaMinGuk.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    @font-face{font-family:"YoonChildfundkoreaMinGuk";src:url("assets/YoonChildfundkoreaMinGuk.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
-    :root{color-scheme:light;--ink:#3c3932}
-    *{box-sizing:border-box}
-    body{min-height:100vh;min-height:100dvh;margin:0;display:grid;place-items:center;background:#0e0e0e;color:var(--ink);font-family:"YoonChildfundkoreaMinGuk",cursive}
-    .paper-shell{width:min(1057px,100vw,71.035vh);aspect-ratio:1057/1488;margin:0}
-    .sheet{position:relative;width:100%;height:100%;container-type:inline-size;background:#f0f1f0 url("assets/duo-story-paper-rough.png") center/100% 100% no-repeat}
-    .page-head{position:absolute;top:6.5%;left:11.5%;margin:0}
-    h1{margin:0;font:400 4.2cqw/1.15 "YoonChildfundkoreaMinGuk",cursive;letter-spacing:.01em;transform:rotate(-3deg)}
-    .story-row{position:absolute;left:11.5%;right:7.5%;display:grid;grid-template-columns:28% minmax(0,1fr);column-gap:5%;align-items:center}
-    .story-row:nth-of-type(1){top:12%;height:19%;--tilt:-2deg;--tape:#e8d6b6;--tape-angle:-7deg}
-    .story-row:nth-of-type(2){top:31.5%;height:23%;--tilt:2deg;--tape:#d7d8bc;--tape-angle:5deg}
-    .story-row:nth-of-type(3){top:55%;height:17.5%;--tilt:-1.8deg;--tape:#e5cfc6;--tape-angle:-4deg}
-    .story-row:nth-of-type(4){top:72.5%;height:20%;--tilt:2deg;--tape:#d6dbd0;--tape-angle:7deg}
-    .story-row--right{grid-template-columns:minmax(0,1fr) 44%}
-    .story-row--right .photo-print,.story-row--right .photo-stack,.story-row--right .photo-trio{grid-column:2;grid-row:1}
-    .story-row--right .story-space{grid-column:1;grid-row:1}
-    .story-row--wide-photo{grid-template-columns:31% minmax(0,1fr)}
-    .story-row--trio{grid-template-columns:minmax(0,1fr) 43%;column-gap:4%}
-    .story-space{min-width:0}
-    .story-copy{font:400 1.55cqw/1.36 "YoonChildfundkoreaMinGuk",cursive;overflow-wrap:break-word;word-break:keep-all;transform:rotate(-.6deg)}
-    .story-row--right .story-copy{text-align:right;transform:rotate(.6deg)}
-    .story-copy p{margin:0 0 .48em}.story-copy p:last-child{margin-bottom:0}
-    .story-label{display:inline-block;min-width:42%;padding:0 0 .3em;border-bottom:1px solid rgba(60,57,50,.4);font-size:1.25em}
-    .photo-print{position:relative;width:100%;margin:0;transform:rotate(var(--tilt));filter:drop-shadow(0 .8cqw 1.2cqw rgba(61,51,40,.2))}
-    .photo-paper{padding:1cqw 1cqw 2.25cqw;background:linear-gradient(145deg,#fffdf8 0%,#f5efe3 100%);clip-path:polygon(.4% .5%,9% 0,19% .35%,30% .1%,42% .45%,53% .08%,65% .4%,77% .05%,88% .35%,99.5% .1%,100% 12%,99.65% 25%,100% 37%,99.7% 52%,100% 68%,99.6% 83%,100% 99.5%,88% 100%,75% 99.68%,62% 100%,49% 99.7%,36% 99.98%,22% 99.64%,10% 100%,.3% 99.5%,0 83%,.3% 67%,0 49%,.4% 31%,0 15%)}
-    .photo-print img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;clip-path:polygon(.5% .3%,10% 0,22% .4%,36% .1%,49% .4%,63% 0,77% .3%,90% 0,99.6% .4%,100% 17%,99.7% 34%,100% 53%,99.6% 73%,100% 99.5%,83% 100%,66% 99.7%,49% 100%,32% 99.6%,16% 100%,.4% 99.5%,0 81%,.3% 60%,0 40%,.4% 20%)}
-    .photo-print--landscape img{aspect-ratio:4/3}.photo-print--landscape .photo-paper{padding-bottom:1.4cqw}
-    .tape{position:absolute;z-index:5;top:-1.2cqw;left:50%;display:block;width:9cqw;height:2.5cqw;opacity:.81;background:repeating-linear-gradient(92deg,rgba(255,255,255,.24) 0 2px,rgba(85,68,42,.04) 3px 4px),var(--tape);box-shadow:0 2px 5px rgba(54,44,31,.15);clip-path:polygon(0 7%,4% 0,95% 2%,100% 10%,98% 91%,94% 100%,5% 96%,0 89%);transform:translateX(-50%) rotate(var(--tape-angle))}
-    .photo-stack,.photo-trio{position:relative;width:100%;height:100%}
-    .photo-stack .photo-print{position:absolute;width:58%}
-    .photo-stack .photo-print:first-child{top:0;left:0;z-index:1;--tilt:-5deg;--tape:#dfd4ba;--tape-angle:-5deg}
-    .photo-stack .photo-print:last-child{top:11%;right:0;z-index:2;--tilt:5deg;--tape:#e8d2c9;--tape-angle:5deg}
-    .photo-stack .tape,.photo-trio .tape{width:7cqw}
-    .photo-trio .photo-print{position:absolute;width:50%}
-    .photo-trio .photo-print:nth-child(1){top:1%;left:0;z-index:1;--tilt:-5deg;--tape:#d8d1b8;--tape-angle:-6deg}
-    .photo-trio .photo-print:nth-child(2){top:7%;right:0;z-index:2;--tilt:4deg;--tape:#e6cfc6;--tape-angle:4deg}
-    .photo-trio .photo-print:nth-child(3){top:37%;left:25%;z-index:3;width:46%;--tilt:-1deg;--tape:#d5dbcf;--tape-angle:-3deg}
-    .page-foot{position:absolute;left:11.5%;right:7.5%;bottom:3.8%;display:flex;align-items:center;justify-content:space-between;gap:2cqw}
-    .page-foot a{color:inherit;font:400 2.75cqw/1.2 "YoonChildfundkoreaMinGuk",cursive;text-decoration:none}
-    .page-foot a:hover,.page-foot a:focus-visible{color:#805b4a;text-decoration:underline;text-underline-offset:.2em}
-    .page-count{font:400 2cqw/1 "YoonChildfundkoreaMinGuk",cursive;opacity:.6}
-    @media(max-width:600px){
-      body{display:block;background:#f0eee8}.paper-shell{width:100%;aspect-ratio:auto}.sheet{height:auto;min-height:100vh;padding:9% 9% 12% 13%;background-size:100% 100%}
-      .page-head,.story-row,.page-foot{position:static}.page-head{margin:0 0 8%}h1{font-size:clamp(23px,6vw,36px)}
-      .story-row,.story-row--right,.story-row--trio,.story-row--wide-photo{display:flex;flex-direction:column;align-items:stretch;gap:5%;height:auto;margin:0 0 11%}
-      .story-row--right .photo-print,.story-row--right .photo-stack,.story-row--right .photo-trio,.story-row--right .story-space{grid-column:auto;grid-row:auto}
-      .photo-print{width:70%;align-self:flex-start}.story-row--right>.photo-print{align-self:flex-end}
-      .photo-stack{width:92%;aspect-ratio:1.08;height:auto;align-self:flex-end}.photo-stack .photo-print{width:56%}
-      .photo-trio{width:94%;aspect-ratio:1.05;height:auto;align-self:flex-end}.photo-trio .photo-print{width:48%}.photo-trio .photo-print:nth-child(3){top:36%;width:44%}
-      .story-copy{padding-top:5%;font-size:clamp(14px,3.5vw,19px);line-height:1.5}.page-foot{margin-top:12%}.page-foot a{font-size:clamp(13px,3.3vw,19px)}.page-count{font-size:clamp(11px,2.5vw,15px)}
+    @font-face { font-family:"YoonChildfundkoreaMinGuk"; src:url("assets/YoonChildfundkoreaMinGuk.woff2") format("woff2"); font-style:normal; font-weight:400; font-display:block; }
+    :root { color-scheme:light; --ink:#3c3932; }
+    * { box-sizing:border-box; }
+    body { min-height:100vh; min-height:100dvh; margin:0; display:grid; place-items:center; background:#0e0e0e; color:var(--ink); font-family:"YoonChildfundkoreaMinGuk",cursive; }
+    .paper-shell { width:min(1057px,100vw,71.035vh); aspect-ratio:1057 / 1488; margin:0; }
+    .sheet { position:relative; width:100%; height:100%; container-type:inline-size; background:#f0f1f0 url("assets/duo-story-paper-rough.png") center / 100% 100% no-repeat; }
+    .page-head { position:absolute; top:8.3%; left:11.5%; margin:0; }
+    h1 { margin:0; font:400 4.2cqw/1.15 "YoonChildfundkoreaMinGuk",cursive; letter-spacing:.01em; transform:rotate(-3deg); }
+    .story-row { position:absolute; left:11.5%; right:7.5%; display:grid; grid-template-columns:24% minmax(0,1fr); column-gap:6%; align-items:center; }
+    .story-row:nth-of-type(1) { top:15%; height:18%; --tilt:-2deg; --tape:#e8d6b6; --tape-angle:-7deg; }
+    .story-row:nth-of-type(2) { top:33.5%; height:24%; --tilt:2deg; --tape:#d7d8bc; --tape-angle:5deg; }
+    .story-row:nth-of-type(3) { top:58%; height:17%; --tilt:-1.8deg; --tape:#e5cfc6; --tape-angle:-4deg; }
+    .story-row:nth-of-type(4) { top:75.5%; height:16.5%; --tilt:2deg; --tape:#d6dbd0; --tape-angle:7deg; }
+    .story-row--right { grid-template-columns:minmax(0,1fr) 31%; }
+    .story-row--right .photo-print,.story-row--right .photo-stack { grid-column:2; grid-row:1; }
+    .story-row--right .story-space { grid-column:1; grid-row:1; }
+    .story-row--wide-photo { grid-template-columns:22% minmax(0,1fr); }
+    .story-row--portrait-right { grid-template-columns:minmax(0,1fr) 22%; }
+    .story-row--pair { grid-template-columns:minmax(0,1fr) 47%; column-gap:4%; }
+    .story-space { min-width:0; }
+    .story-copy { font:400 1.7cqw/1.38 "YoonChildfundkoreaMinGuk",cursive; overflow-wrap:break-word; word-break:keep-all; transform:rotate(-.6deg); }
+    .story-row--right .story-copy { text-align:right; transform:rotate(.6deg); }
+    .story-copy p { margin:0 0 .55em; }
+    .story-copy p:last-child { margin-bottom:0; }
+    .story-label { display:inline-block; min-width:42%; padding:0 0 .3em; border-bottom:1px solid rgba(60,57,50,.4); font-size:1.25em; }
+    .photo-print { position:relative; width:100%; margin:0; transform:rotate(var(--tilt)); filter:drop-shadow(0 .8cqw 1.2cqw rgba(61,51,40,.2)); }
+    .photo-paper { padding:1cqw 1cqw 2.25cqw; background:linear-gradient(145deg,#fffdf8 0%,#f5efe3 100%); clip-path:polygon(.4% .5%,9% 0,19% .35%,30% .1%,42% .45%,53% .08%,65% .4%,77% .05%,88% .35%,99.5% .1%,100% 12%,99.65% 25%,100% 37%,99.7% 52%,100% 68%,99.6% 83%,100% 99.5%,88% 100%,75% 99.68%,62% 100%,49% 99.7%,36% 99.98%,22% 99.64%,10% 100%,.3% 99.5%,0 83%,.3% 67%,0 49%,.4% 31%,0 15%); }
+    .photo-print img { display:block; width:100%; height:auto; aspect-ratio:3 / 4; object-fit:cover; clip-path:polygon(.5% .3%,10% 0,22% .4%,36% .1%,49% .4%,63% 0,77% .3%,90% 0,99.6% .4%,100% 17%,99.7% 34%,100% 53%,99.6% 73%,100% 99.5%,83% 100%,66% 99.7%,49% 100%,32% 99.6%,16% 100%,.4% 99.5%,0 81%,.3% 60%,0 40%,.4% 20%); }
+    .photo-print--ink img { object-position:50% 100%; }
+    .tape { position:absolute; z-index:2; top:-1.2cqw; left:50%; display:block; width:9cqw; height:2.5cqw; opacity:.81; background:repeating-linear-gradient(92deg,rgba(255,255,255,.24) 0 2px,rgba(85,68,42,.04) 3px 4px),var(--tape); box-shadow:0 2px 5px rgba(54,44,31,.15); clip-path:polygon(0 7%,4% 0,95% 2%,100% 10%,98% 91%,94% 100%,5% 96%,0 89%); transform:translateX(-50%) rotate(var(--tape-angle)); }
+    .photo-stack { position:relative; width:100%; height:100%; }
+    .photo-stack .photo-print { position:absolute; width:56%; }
+    .photo-stack .photo-print:first-child { top:0; left:0; --tilt:-5deg; --tape:#dfd4ba; --tape-angle:-5deg; }
+    .photo-stack .photo-print:last-child { top:12%; right:0; z-index:1; --tilt:5deg; --tape:#e8d2c9; --tape-angle:5deg; }
+    .photo-stack .tape { width:7cqw; }
+    .photo-print--landscape img { aspect-ratio:4 / 3; }
+    .story-row--right .photo-trio { grid-column:2; grid-row:1; }
+    .photo-trio { position:relative; width:100%; height:100%; }
+    .photo-trio .photo-print { position:absolute; width:37%; }
+    .photo-trio .photo-print:nth-child(1) { top:3%; left:0; --tilt:-5deg; --tape:#d8d1b8; --tape-angle:-6deg; }
+    .photo-trio .photo-print:nth-child(2) { top:10%; left:31.5%; z-index:1; --tilt:4deg; --tape:#e6cfc6; --tape-angle:4deg; }
+    .photo-trio .photo-print:nth-child(3) { top:3%; right:0; z-index:2; --tilt:-2deg; --tape:#d5dbcf; --tape-angle:-3deg; }
+    .photo-trio .tape { width:7cqw; }
+    .page-foot { position:absolute; left:11.5%; right:7.5%; bottom:4.3%; display:flex; align-items:center; justify-content:space-between; gap:2cqw; }
+    .page-foot a { color:inherit; font:400 2.75cqw/1.2 "YoonChildfundkoreaMinGuk",cursive; text-decoration:none; }
+    .page-foot a:hover,.page-foot a:focus-visible { color:#805b4a; text-decoration:underline; text-underline-offset:.2em; }
+    .page-count { font:400 2cqw/1 "YoonChildfundkoreaMinGuk",cursive; opacity:.6; }
+    @media (max-width:600px) {
+      body { display:block; background:#f0eee8; }
+      .paper-shell { width:100%; aspect-ratio:auto; }
+      .sheet { height:auto; min-height:100vh; padding:9% 9% 12% 13%; background-size:100% 100%; }
+      .page-head,.story-row,.page-foot { position:static; }
+      .page-head { margin:0 0 8%; }
+      h1 { font-size:clamp(23px,6vw,36px); }
+      .story-row,.story-row--right,.story-row--pair,.story-row--wide-photo,.story-row--portrait-right { display:flex; flex-direction:column; align-items:stretch; gap:5%; height:auto; margin:0 0 11%; }
+      .story-row--right .photo-print,.story-row--right .photo-stack,.story-row--right .photo-trio,.story-row--right .story-space { grid-column:auto; grid-row:auto; }
+      .photo-print { width:65%; align-self:flex-start; }
+      .story-row--right > .photo-print { align-self:flex-end; }
+      .photo-stack { width:88%; aspect-ratio:1.15; height:auto; align-self:flex-end; }
+      .photo-stack .photo-print { width:52%; }
+      .photo-trio { width:88%; aspect-ratio:1.6; height:auto; align-self:flex-end; }
+      .photo-trio .photo-print { width:37%; }
+      .story-copy { padding-top:5%; font-size:clamp(14px,3.5vw,19px); line-height:1.5; }
+      .page-foot { margin-top:12%; }
+      .page-foot a { font-size:clamp(13px,3.3vw,19px); }
+      .page-count { font-size:clamp(11px,2.5vw,15px); }
     }
   </style>
+  <link rel="stylesheet" href="assets/duo-story-paper-top.css">
 </head>
 <body>
   <div class="paper-shell">
     <main class="sheet">
       <header class="page-head"><h1>둘이 만드는 이야기 4.</h1></header>
 
-      <section class="story-row story-row--left story-row--wide-photo" aria-label="유화로 완성된 전구사람">
-        <figure class="photo-print photo-print--landscape"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-painting.png" width="1448" height="1086" alt="깊은 어둠 속에서 빛을 내는 전구사람 유화" loading="eager" decoding="async"></div></figure>
+      <section class="story-row story-row--left" aria-label="유화로 완성된 전구사람">
+        <figure class="photo-print photo-print--landscape"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-painting.jpg" width="1280" height="867" alt="깊은 어둠 속에서 빛을 내는 전구사람 유화" loading="eager" decoding="async"></div></figure>
         <div class="story-space"><div class="story-copy"><p class="story-label">01 / 전구사람, 완성</p><p>유화로 그린 전구사람이 완성되었어요. 사진만으로는 다 담기지 않는 깊은 어둠과 찬란한 빛의 어우러짐이 소설 『전구사람』의 메시지를 충분히 표현해 내고 있어요.</p><p>한 달에 걸쳐 작업한 다이어리의 손길이 그대로 느껴지는 그림이죠. 이 작품은 앞으로 『전구사람』의 모티브이자 대표 그림이 될 거예요.</p></div></div>
       </section>
 
-      <section class="story-row story-row--right" aria-label="펜과 잉크로 그리는 전구사람">
+      <section class="story-row story-row--right story-row--pair" aria-label="펜과 잉크로 그리는 전구사람">
         <div class="photo-stack" role="group" aria-label="전구사람을 연구하는 작업 장면과 스케치">
-          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-ink-work.jpg" width="3024" height="4032" alt="펜과 여러 색의 잉크로 그림을 그리는 작업 장면" loading="eager" decoding="async"></div></figure>
-          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-bulb-sketches.jpg" width="2408" height="2805" alt="펜과 잉크로 다양하게 그려 본 전구사람 스케치" loading="eager" decoding="async"></div></figure>
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-ink-work.jpg" width="2880" height="3840" alt="펜과 여러 색의 잉크로 그림을 그리는 작업 장면" loading="eager" decoding="async"></div></figure>
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-bulb-sketches.jpg" width="1098" height="1280" alt="펜과 잉크로 다양하게 그려 본 전구사람 스케치" loading="eager" decoding="async"></div></figure>
         </div>
         <div class="story-space"><div class="story-copy"><p class="story-label">02 / 펜과 잉크로</p><p>동화책에 들어갈 그림은 펜과 잉크로 그리기로 했어요. 지금은 다양한 모습의 전구사람을 그려 보는 중이에요.</p><p>조금 더 풍부한 색감을 표현하기 위해 우리는 다시 잉크숍으로 향했습니다!</p></div></div>
       </section>
 
       <section class="story-row story-row--left story-row--wide-photo" aria-label="함께 그림 그리는 시간">
-        <figure class="photo-print photo-print--landscape"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-drawing-together.JPG" width="5712" height="4284" alt="같은 의자를 바라보며 각자의 스케치북에 그린 그림" loading="eager" decoding="async"></div></figure>
+        <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-drawing-together.jpg" width="2880" height="3840" alt="같은 의자를 바라보며 각자의 스케치북에 그린 그림" loading="eager" decoding="async"></div></figure>
         <div class="story-space"><div class="story-copy"><p class="story-label">03 / 함께 그리는 시간</p><p>오늘도 함께 그림을 그렸어요. 만날 때마다 그림을 그리기로 했거든요. 언젠가는 마음에 쏙 드는 그림을 그려낼 수 있겠지 하는 기대를 품고 있답니다. ㅎㅎㅎ</p><p>제가 잊고 있으면 “자, 오늘은 뭘 그려 볼까요?”라고 꼭 알려주고 그림을 그리게 해 주는 다이어리 덕분에, 우리만의 새로운 루틴이 생기고 있어요.</p></div></div>
       </section>
 
-      <section class="story-row story-row--right story-row--trio" aria-label="새로운 잉크와 테스트 그림">
+      <section class="story-row story-row--right story-row--pair" aria-label="새로운 잉크와 테스트 그림">
         <div class="photo-trio" role="group" aria-label="새로 구매한 잉크와 다이어리의 테스트 그림 세 장">
-          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-new-inks.jpg" width="3024" height="4032" alt="상자와 테이블 위에 놓인 새 잉크병들" loading="eager" decoding="async"></div></figure>
-          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-window-drawing.jpg" width="2324" height="3186" alt="갈색 잉크로 그린 창가 식물과 메리 크리스마스 글씨" loading="eager" decoding="async"></div></figure>
-          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-christmas-tree.PNG" width="1772" height="1947" alt="초록 잉크로 그린 별이 빛나는 크리스마스트리" loading="eager" decoding="async"></div></figure>
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-new-inks.jpg" width="960" height="1280" alt="상자와 테이블 위에 놓인 새 잉크병들" loading="eager" decoding="async"></div></figure>
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-window-drawing.jpg" width="933" height="1280" alt="갈색 잉크로 그린 창가 식물과 메리 크리스마스 글씨" loading="eager" decoding="async"></div></figure>
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-4-christmas-tree.jpg" width="1164" height="1280" alt="초록 잉크로 그린 별이 빛나는 크리스마스트리" loading="eager" decoding="async"></div></figure>
         </div>
         <div class="story-space"><div class="story-copy"><p class="story-label">04 / 새로운 잉크 테스트</p><p>추가로 구매한 잉크들과 다이어리의 테스트 작업이에요. 색감이 정말 예뻐서 앞으로의 작업이 더욱 기대돼요~~</p><p>다이어리가 이것저것 그려 본 그림들도 정말 예쁘네요.</p></div></div>
       </section>

@@ -230,10 +230,10 @@ window.INTOTHEM_TODAY_POSTS = [
     ]
   },
   {
-    title: "둘이 만드는 이야기 3.",
+    title: "둘이 만드는 이야기 4.",
     category: "함께 만드는 이야기",
     series: "duo-story",
-    href: "duo-story-3.html",
+    href: "duo-story-4.html",
     storyId: "story-duo"
   },
   {
