@@ -5,6 +5,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "천사보다 뛰어나신 예수 그리스도",
+    publishedAt: "2026-12-07T17:56:35+09:00",
+    featureTitle: "천사보다 뛰어나신 예수 그리스도",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 4절에서 천사보다 뛰어나신 예수 그리스도를 살펴보고, 천사와의 비교를 따라 이어질 묵상을 준비합니다.",
+    storySummary: "히브리서 기자가 천사와 비교하며 설명하는 예수 그리스도의 위대하심을 묵상합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-12.html",
+    storyId: "story-hebrews-angels",
+    leadParagraphs: [
+      "히브리서 1장 1~3절에서는 예수 그리스도께서 누구신지 그리고 무슨 일을 하셨는지를 간략하게 설명합니다.",
+      "히브리 기자는 이어서 유대교에서 중요하게 여기는 것들을 예수 그리스도와 비교합니다.",
+      "첫 번째 비교 대상은 천사입니다. 히브리서 1장 4절은 그리스도께서 천사보다 뛰어나시다고 말합니다.",
+      "천사가 유대인들에게 갖는 의미와 예수 그리스도의 위대하심을 앞으로 몇 단락에 걸쳐 살펴봅니다."
+    ]
+  },
+  {
     title: "둘이 만드는 이야기 4.",
     publishedAt: "2026-12-06T05:44:36+09:00",
     featureTitle: "전구사람의 그림이 완성되었습니다",
