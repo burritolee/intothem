@@ -5,6 +5,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "아들의 이름을 기업으로 받으신 예수님",
+    publishedAt: "2026-12-08T08:33:49+09:00",
+    featureTitle: "아들의 이름을 기업으로 받으신 예수님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 4~5절과 구약의 말씀을 따라, 천사와 구별되는 하나님의 아들이신 예수 그리스도를 묵상합니다.",
+    storySummary: "시편과 사무엘하의 말씀을 통해 예수 그리스도께서 천사보다 뛰어나신 이유를 살펴봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-13.html",
+    storyId: "story-hebrews-sonship",
+    leadParagraphs: [
+      "히브리 기자는 천사와 그리스도의 근본적 차이를 먼저 선포합니다.",
+      "천사는 하나님이 창조하신 피조물이지만, 그리스도께서는 하나님의 아들이라는 이름을 기업으로 받으셨습니다.",
+      "히브리서 1장 5절은 시편과 사무엘하의 말씀을 인용하며 그 차이를 설명합니다.",
+      "다윗의 후손으로 오실 메시아에 대한 약속을 따라 예수 그리스도의 권세를 묵상합니다."
+    ]
+  },
+  {
     title: "천사보다 뛰어나신 예수 그리스도",
     publishedAt: "2026-12-07T17:56:35+09:00",
     featureTitle: "천사보다 뛰어나신 예수 그리스도",
