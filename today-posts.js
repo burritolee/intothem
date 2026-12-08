@@ -5,6 +5,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "천사들의 경배를 받으시는 예수님",
+    publishedAt: "2026-12-09T06:36:14+09:00",
+    featureTitle: "천사들의 경배를 받으시는 예수님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 6절에서 천사들의 경배를 받으시는 예수 그리스도의 위대하심을 묵상합니다.",
+    storySummary: "천사들이 하나님의 맏아들에게 경배하라는 말씀과 그 구약 인용을 함께 살펴봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-14.html",
+    storyId: "story-hebrews-worship",
+    leadParagraphs: [
+      "천사는 사람보다 여러 면에서 우월한 초자연적 존재이지만 하나님이 창조하신 피조물입니다.",
+      "히브리서 1장 6절은 하나님께서 천사들에게 맏아들께 경배하라고 하신 말씀을 전합니다.",
+      "신명기 32장 43절의 사본과 번역본을 살피며 그 구약 인용의 배경을 돌아봅니다.",
+      "천사들의 경배를 받으시는 예수 그리스도의 위대하심을 묵상합니다."
+    ]
+  },
+  {
     title: "아들의 이름을 기업으로 받으신 예수님",
     publishedAt: "2026-12-08T08:33:49+09:00",
     featureTitle: "아들의 이름을 기업으로 받으신 예수님",
