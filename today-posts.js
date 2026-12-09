@@ -5,6 +5,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "영원한 보좌의 왕, 예수 그리스도",
+    publishedAt: "2026-12-10T07:41:09+09:00",
+    featureTitle: "영원한 보좌의 왕, 예수 그리스도",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 7~9절에서 천사의 사역과 예수 그리스도의 영원한 통치를 비교하며 묵상합니다.",
+    storySummary: "시편 104편과 45편을 따라 천사의 사역, 그리스도의 영원한 보좌와 기름 부음을 묵상합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-15.html",
+    storyId: "story-hebrews-throne",
+    leadParagraphs: [
+      "히브리서 1장 7~9절은 천사와 아들 그리스도를 역할을 기준으로 비교합니다.",
+      "천사들은 바람과 불꽃처럼 하나님의 사역을 위한 역할을 감당합니다.",
+      "아들에 관해서는 보좌가 영원하고 나라의 홀이 공평하다고 말합니다.",
+      "의를 사랑하고 불법을 미워하시는 그리스도께서는 왕과 선지자와 제사장의 역할을 모두 감당하셨습니다."
+    ]
+  },
+  {
     title: "천사들의 경배를 받으시는 예수님",
     publishedAt: "2026-12-09T06:36:14+09:00",
     featureTitle: "천사들의 경배를 받으시는 예수님",
