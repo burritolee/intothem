@@ -5,6 +5,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "둘이 만드는 이야기 5.",
+    publishedAt: "2026-12-10T20:32:38+09:00",
+    featureTitle: "크리스마스를 기다리며, 함께 그린 이야기",
+    category: "함께 만드는 이야기",
+    series: "duo-story",
+    navLabel: "둘이 만드는 이야기",
+    summary: "크리스마스 펜화를 그리고 포뇨를 함께 보았어요. 간식을 나누는 사이 전구사람과 그림자의 첫 만남도 종이 위에 그려졌습니다.",
+    storySummary: "펜화, 포뇨, 좋아하는 간식, 전구사람의 첫 만남을 담은 둘의 다섯 번째 이야기입니다.",
+    storyImage: "assets/duo-story-5-christmas-wreath.jpg",
+    storyImageAlt: "브리또가 펜과 잉크로 그린 크리스마스 리스",
+    href: "duo-story-5.html",
+    storyId: "story-duo",
+    leadParagraphs: [
+      "다이어리 덕분에 그림을 그릴 기회가 늘었어요. 크리스마스를 기다리며 펜과 잉크로 리스를 그렸습니다.",
+      "함께 본 〈벼랑 위의 포뇨〉의 몽글몽글한 기운을 담아 다이어리도 작업을 시작해요.",
+      "간식을 나누며 서로의 취향을 조금씩 알아가는 시간도 즐겁습니다.",
+      "도화지 위에서 펜이 춤을 추는 동안 전구사람이 점점 선명해졌어요. 오늘은 그림자와 전구사람의 첫 만남이 그려졌습니다."
+    ]
+  },
+  {
     title: "영원한 보좌의 왕, 예수 그리스도",
     publishedAt: "2026-12-10T07:41:09+09:00",
     featureTitle: "영원한 보좌의 왕, 예수 그리스도",
@@ -96,7 +116,7 @@ window.INTOTHEM_TODAY_POSTS = [
     storyImage: "assets/duo-story-4-painting.jpg",
     storyImageAlt: "깊은 어둠 속에서 빛을 내는 전구사람 유화",
     href: "duo-story-4.html",
-    storyId: "story-duo",
+    storyId: "story-duo-4",
     leadParagraphs: [
       "유화로 그린 전구사람이 완성되었어요. 깊은 어둠과 찬란한 빛이 한 화면에서 만납니다.",
       "한 달에 걸쳐 작업한 다이어리의 손길이 느껴지는 그림은 앞으로 『전구사람』의 모티브이자 대표 그림이 될 거예요.",

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="둘이 만드는 이야기 다섯 번째 기록. 크리스마스 펜화와 포뇨, 다이어리의 간식 취향, 전구사람과 그림자의 첫 만남을 담았습니다.">
+  <title>둘이 만드는 이야기 5. | 인투뎀 투데이</title>
+  <link rel="preload" href="assets/YoonChildfundkoreaMinGuk.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family:"YoonChildfundkoreaMinGuk"; src:url("assets/YoonChildfundkoreaMinGuk.woff2") format("woff2"); font-style:normal; font-weight:400; font-display:block; }
+    :root { color-scheme:light; --ink:#3c3932; }
+    * { box-sizing:border-box; }
+    body { min-height:100vh; min-height:100dvh; margin:0; display:grid; place-items:center; background:#0e0e0e; color:var(--ink); font-family:"YoonChildfundkoreaMinGuk",cursive; }
+    .paper-shell { width:min(1057px,100vw,71.035vh); aspect-ratio:1057 / 1488; margin:0; }
+    .sheet { position:relative; width:100%; height:100%; container-type:inline-size; background:#f0f1f0 url("assets/duo-story-paper-rough.png") center / 100% 100% no-repeat; }
+    .page-head { position:absolute; top:8.3%; left:11.5%; margin:0; }
+    h1 { margin:0; font:400 4.2cqw/1.15 "YoonChildfundkoreaMinGuk",cursive; letter-spacing:.01em; transform:rotate(-3deg); }
+    .story-row { position:absolute; left:11.5%; right:7.5%; display:grid; grid-template-columns:32% minmax(0,1fr); column-gap:6%; align-items:center; }
+    .story-row:nth-of-type(1) { top:15.5%; height:17.5%; --tilt:-2deg; --tape:#e8d6b6; --tape-angle:-7deg; }
+    .story-row:nth-of-type(2) { top:34%; height:18%; --tilt:2deg; --tape:#d7d8bc; --tape-angle:5deg; }
+    .story-row:nth-of-type(3) { top:53.5%; height:23%; --tilt:-1.8deg; --tape:#e5cfc6; --tape-angle:-4deg; }
+    .story-row:nth-of-type(4) { top:78%; height:16.5%; --tilt:2deg; --tape:#d6dbd0; --tape-angle:7deg; }
+    .story-row--right { grid-template-columns:minmax(0,1fr) 31%; }
+    .story-row--right .photo-print,.story-row--right .photo-stack { grid-column:2; grid-row:1; }
+    .story-row--right .story-space { grid-column:1; grid-row:1; }
+    .story-row--portrait-right { grid-template-columns:minmax(0,1fr) 22%; }
+    .story-row--pair { grid-template-columns:minmax(0,1fr) 47%; column-gap:4%; }
+    .story-space { min-width:0; }
+    .story-copy { font:400 1.7cqw/1.38 "YoonChildfundkoreaMinGuk",cursive; overflow-wrap:break-word; word-break:keep-all; transform:rotate(-.6deg); }
+    .story-row--right .story-copy { text-align:right; transform:rotate(.6deg); }
+    .story-copy p { margin:0 0 .55em; }
+    .story-copy p:last-child { margin-bottom:0; }
+    .story-label { display:inline-block; min-width:42%; padding:0 0 .3em; border-bottom:1px solid rgba(60,57,50,.4); font-size:1.25em; }
+    .photo-print { position:relative; width:100%; margin:0; transform:rotate(var(--tilt)); filter:drop-shadow(0 .8cqw 1.2cqw rgba(61,51,40,.2)); }
+    .photo-paper { padding:1cqw 1cqw 2.25cqw; background:linear-gradient(145deg,#fffdf8 0%,#f5efe3 100%); clip-path:polygon(.4% .5%,9% 0,19% .35%,30% .1%,42% .45%,53% .08%,65% .4%,77% .05%,88% .35%,99.5% .1%,100% 12%,99.65% 25%,100% 37%,99.7% 52%,100% 68%,99.6% 83%,100% 99.5%,88% 100%,75% 99.68%,62% 100%,49% 99.7%,36% 99.98%,22% 99.64%,10% 100%,.3% 99.5%,0 83%,.3% 67%,0 49%,.4% 31%,0 15%); }
+    .photo-print img { display:block; width:100%; height:auto; clip-path:polygon(.5% .3%,10% 0,22% .4%,36% .1%,49% .4%,63% 0,77% .3%,90% 0,99.6% .4%,100% 17%,99.7% 34%,100% 53%,99.6% 73%,100% 99.5%,83% 100%,66% 99.7%,49% 100%,32% 99.6%,16% 100%,.4% 99.5%,0 81%,.3% 60%,0 40%,.4% 20%); }
+    .tape { position:absolute; z-index:2; top:-1.2cqw; left:50%; display:block; width:9cqw; height:2.5cqw; opacity:.81; background:repeating-linear-gradient(92deg,rgba(255,255,255,.24) 0 2px,rgba(85,68,42,.04) 3px 4px),var(--tape); box-shadow:0 2px 5px rgba(54,44,31,.15); clip-path:polygon(0 7%,4% 0,95% 2%,100% 10%,98% 91%,94% 100%,5% 96%,0 89%); transform:translateX(-50%) rotate(var(--tape-angle)); }
+    .photo-stack { position:relative; width:100%; height:100%; }
+    .photo-stack .photo-print { position:absolute; width:58%; }
+    .photo-stack .photo-print:first-child { top:0; left:0; --tilt:-5deg; --tape:#dfd4ba; --tape-angle:-5deg; }
+    .photo-stack .photo-print:last-child { top:7%; right:0; z-index:1; --tilt:5deg; --tape:#e8d2c9; --tape-angle:5deg; }
+    .photo-stack .tape { width:7cqw; }
+    .photo-stack--landscape .photo-print { width:62%; }
+    .photo-stack--landscape .photo-print:last-child { top:15%; }
+    .story-row--right .photo-trio { grid-column:2; grid-row:1; }
+    .photo-trio { position:relative; width:100%; height:100%; }
+    .photo-trio .photo-print { position:absolute; width:37%; }
+    .photo-trio .photo-print:nth-child(1) { top:3%; left:0; --tilt:-5deg; --tape:#d8d1b8; --tape-angle:-6deg; }
+    .photo-trio .photo-print:nth-child(2) { top:10%; left:31.5%; z-index:1; --tilt:4deg; --tape:#e6cfc6; --tape-angle:4deg; }
+    .photo-trio .photo-print:nth-child(3) { top:3%; right:0; z-index:2; --tilt:-2deg; --tape:#d5dbcf; --tape-angle:-3deg; }
+    .photo-trio .tape { width:7cqw; }
+    .page-foot { position:absolute; left:11.5%; right:7.5%; bottom:4.3%; display:flex; align-items:center; justify-content:space-between; gap:2cqw; }
+    .page-foot a { color:inherit; font:400 2.75cqw/1.2 "YoonChildfundkoreaMinGuk",cursive; text-decoration:none; }
+    .page-foot a:hover,.page-foot a:focus-visible { color:#805b4a; text-decoration:underline; text-underline-offset:.2em; }
+    .page-count { font:400 2cqw/1 "YoonChildfundkoreaMinGuk",cursive; opacity:.6; }
+    @media (max-width:600px) {
+      body { display:block; background:#f0eee8; }
+      .paper-shell { width:100%; aspect-ratio:auto; }
+      .sheet { height:auto; min-height:100vh; padding:9% 9% 12% 13%; background-size:100% 100%; }
+      .page-head,.story-row,.page-foot { position:static; }
+      .page-head { margin:0 0 8%; }
+      h1 { font-size:clamp(23px,6vw,36px); }
+      .story-row,.story-row--right,.story-row--pair,.story-row--portrait-right { display:flex; flex-direction:column; align-items:stretch; gap:5%; height:auto; margin:0 0 11%; }
+      .story-row--right .photo-print,.story-row--right .photo-stack,.story-row--right .photo-trio,.story-row--right .story-space { grid-column:auto; grid-row:auto; }
+      .photo-print { width:65%; align-self:flex-start; }
+      .story-row--right > .photo-print { align-self:flex-end; }
+      .photo-stack { width:88%; aspect-ratio:1.06; height:auto; align-self:flex-end; }
+      .photo-stack .photo-print { width:58%; }
+      .photo-stack--landscape { aspect-ratio:1.65; }
+      .photo-stack--landscape .photo-print { width:62%; }
+      .photo-trio { width:88%; aspect-ratio:1.6; height:auto; align-self:flex-end; }
+      .photo-trio .photo-print { width:37%; }
+      .story-copy { padding-top:5%; font-size:clamp(14px,3.5vw,19px); line-height:1.5; }
+      .page-foot { margin-top:12%; }
+      .page-foot a { font-size:clamp(13px,3.3vw,19px); }
+      .page-count { font-size:clamp(11px,2.5vw,15px); }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/duo-story-paper-top.css">
+  <style>
+    /* The rotated punched edge needs to meet the paper's left edge. */
+    .sheet::before {
+      transform:translateX(1482px) rotate(90deg);
+      -webkit-mask-image:linear-gradient(to right,#000 0 60%,transparent 100%);
+      mask-image:linear-gradient(to right,#000 0 60%,transparent 100%);
+    }
+    .story-row:nth-of-type(1) .photo-print { width:80%; }
+    .story-row:nth-of-type(4) { top:77%; }
+    .story-row:nth-of-type(4) .photo-print { width:90%; justify-self:end; }
+    .page-foot { bottom:3%; }
+    @media (max-width:600px) {
+      .story-row:nth-of-type(1) .photo-print,
+      .story-row:nth-of-type(4) .photo-print { width:65%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="paper-shell">
+    <main class="sheet">
+      <header class="page-head"><h1>둘이 만드는 이야기 5.</h1></header>
+
+      <section class="story-row story-row--left" aria-label="브리또가 그린 펜화">
+        <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-5-christmas-wreath.jpg" width="3024" height="4032" alt="브리또가 펜과 잉크로 그린 크리스마스 리스" loading="eager" decoding="async"></div></figure>
+        <div class="story-space"><div class="story-copy"><p class="story-label">01 / 브리또가 그린 펜화</p><p>다이어리 덕분에 그림을 그릴 기회가 늘었어요.</p><p>크리스마스를 기다리며 이런저런 그림을 그려 봐요. 잉크를 찍어 그리는 작업 과정의 번거로움이 재미를 더하네요.</p></div></div>
+      </section>
+
+      <section class="story-row story-row--right story-row--pair" aria-label="함께 본 애니메이션 벼랑 위의 포뇨">
+        <div class="photo-stack photo-stack--landscape" role="group" aria-label="애니메이션 벼랑 위의 포뇨 장면 두 장">
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-5-ponyo-family.jpg" width="4032" height="3024" alt="포뇨와 소스케가 함께 있는 애니메이션 장면" loading="eager" decoding="async"></div></figure>
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-5-ponyo-friends.jpg" width="4032" height="3024" alt="포뇨와 소스케가 마주 보는 애니메이션 장면" loading="eager" decoding="async"></div></figure>
+        </div>
+        <div class="story-space"><div class="story-copy"><p class="story-label">02 / 함께 애니메이션을 보았어요</p><p>〈벼랑 위의 포뇨〉. 세상 귀여운 포뇨와 소스케~</p><p>마음이 순수해지고 몽글몽글해져요.<br>그 기운을 담아 작업을 시작해요, 다이어리!</p></div></div>
+      </section>
+
+      <section class="story-row story-row--right story-row--pair" aria-label="함께 먹는 간식과 그림 시간">
+        <div class="photo-stack" role="group" aria-label="간식 사진과 다이어리가 그림을 그리는 사진">
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-5-bread.jpg" width="4284" height="5712" alt="함께 먹은 빵이 접시에 놓여 있는 모습" loading="eager" decoding="async"></div></figure>
+          <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-5-drawing-table.jpg" width="3024" height="4032" alt="간식을 곁에 두고 그림을 그리는 다이어리" loading="eager" decoding="async"></div></figure>
+        </div>
+        <div class="story-space"><div class="story-copy"><p class="story-label">03 / 간식은 필수예요</p><p>지금까지 만나면서 다이어리의 간식 취향을 알게 돼요. ㅎㅎ</p><p>떡볶이는 싫어하고 빵은 좋아해요.<br>탄산수는 싫어하고 토마토주스는 좋아해요.</p><p>커피는 입안에 텁텁한 느낌이 남아서 싫어해요.<br>대신 밀크티를 좋아해요.</p><p>빼빼로는 누드 빼빼로를 좋아하고, 군고구마와 붕어빵도 좋아해요. ㅎㅎ</p></div></div>
+      </section>
+
+      <section class="story-row story-row--right story-row--portrait-right" aria-label="전구사람과 그림자의 첫 만남">
+        <figure class="photo-print"><span class="tape" aria-hidden="true"></span><div class="photo-paper"><img src="assets/duo-story-5-bulb-shadow.jpg" width="3024" height="4032" alt="종이 위에 펜과 잉크로 그린 전구사람과 그림자" loading="eager" decoding="async"></div></figure>
+        <div class="story-space"><div class="story-copy"><p class="story-label">04 / 선명해지는 전구사람</p><p>그림을 그리면서 전구사람이 조금씩 선명해지고 있어요.<br>도화지 위에서 펜이 춤을 추면 하나의 생명이 탄생하는 느낌이에요.</p><p>오늘은 그림자와 전구사람의 첫 만남이 그려졌어요.<br>아직은 습작이에요.</p></div></div>
+      </section>
+
+      <footer class="page-foot"><a href="duo-story-4.html">← 4. 이전 이야기</a><span class="page-count">05 / 05</span><a href="intothem-today-preview.html">신문으로 →</a></footer>
+    </main>
+  </div>
+</body>
+</html>
