@@ -9,6 +9,16 @@
     .map(({ post }) => post);
   const latest = posts[0];
   if (!latest) return;
+  const coverPosts = latest.coverGroup
+    ? posts.filter((post) => post.coverGroup === latest.coverGroup)
+    : [latest];
+  const hasMultipleCoverStories = coverPosts.length > 1;
+  const coverTitle = hasMultipleCoverStories
+    ? latest.coverTitle || coverPosts.map((post) => post.title).join(" · ")
+    : latest.featureTitle || latest.title;
+  const coverSummary = hasMultipleCoverStories
+    ? latest.coverSummary || coverPosts.map((post) => post.summary).join(" ")
+    : latest.summary;
   const previousInSeries = latest.series
     ? posts.slice(1).filter((post) => post.series === latest.series)
     : [];
@@ -24,32 +34,54 @@
 
   // 로컬 홈페이지의 인투뎀 투데이 진입 영역.
   setText(".today-feature-series", latest.category);
-  setText(".today-feature-title", latest.featureTitle || latest.title);
-  setText(".today-feature-desc", latest.summary);
+  setText(".today-feature-title", coverTitle);
+  setText(".today-feature-desc", coverSummary);
   setHref(".today-feature-link", latest.href);
-  setText(".now-today-feature strong", latest.featureTitle || latest.title);
+  setText(".now-today-feature strong", coverTitle);
 
   // 인투뎀 투데이의 첫 표제와 기사 소개를 한 기록에서 함께 갱신합니다.
   const leadTitle = document.getElementById("lead-title");
   if (!leadTitle) return;
-  leadTitle.textContent = latest.featureTitle || latest.title;
-  setText(".lead-heading .standfirst", latest.summary);
+  leadTitle.textContent = coverTitle;
+  setText(".lead-heading .standfirst", coverSummary);
 
   const leadCopy = document.querySelector(".lead-copy");
   if (leadCopy) {
-    const paragraphs = (latest.leadParagraphs || []).map((text) => {
-      const p = document.createElement("p");
-      p.textContent = text;
-      return p;
-    });
-    const link = document.createElement("a");
-    link.className = "read-link";
-    link.href = latest.href;
-    link.textContent = "첫 기사 읽기";
-    leadCopy.replaceChildren(...paragraphs, link);
+    leadCopy.classList.toggle("lead-copy--multiple", hasMultipleCoverStories);
+    if (hasMultipleCoverStories) {
+      const features = coverPosts.map((post, index) => {
+        const feature = document.createElement("section");
+        feature.className = "lead-feature";
+        const kicker = document.createElement("p");
+        kicker.className = "kicker";
+        kicker.textContent = `${String(index + 1).padStart(2, "0")} / ${post.category}`;
+        const heading = document.createElement("h3");
+        heading.textContent = post.title;
+        const summary = document.createElement("p");
+        summary.textContent = post.storySummary || post.summary;
+        const link = document.createElement("a");
+        link.className = "read-link";
+        link.href = post.href;
+        link.textContent = post.series === "studio-art" ? "작업 노트 읽기" : "이야기 읽기";
+        feature.append(kicker, heading, summary, link);
+        return feature;
+      });
+      leadCopy.replaceChildren(...features);
+    } else {
+      const paragraphs = (latest.leadParagraphs || []).map((text) => {
+        const p = document.createElement("p");
+        p.textContent = text;
+        return p;
+      });
+      const link = document.createElement("a");
+      link.className = "read-link";
+      link.href = latest.href;
+      link.textContent = "첫 기사 읽기";
+      leadCopy.replaceChildren(...paragraphs, link);
+    }
   }
 
-  // 최신 기사를 첫 번째 카드로 올리고, NEW 표시는 그 카드에만 붙입니다.
+  // 최신 기사를 첫 번째 카드로 올리고, 이번 표지에 실린 기사에 NEW를 붙입니다.
   const stories = document.querySelector(".stories");
   if (stories) {
     let story = latest.storyId && document.getElementById(latest.storyId)?.closest(".story");
@@ -128,6 +160,14 @@
       latestNav.href = `#${latest.storyId || story.id}`;
       latestNav.textContent = `${latest.navLabel || latest.category} · NEW`;
     }
+    document.querySelectorAll(".section-index a").forEach((anchor) => {
+      if (anchor !== latestNav) anchor.textContent = anchor.textContent.replace(/\s*·\s*NEW\s*$/, "");
+    });
+    coverPosts.slice(1).forEach((post) => {
+      const anchor = [...document.querySelectorAll(".section-index a")].find((item) =>
+        item !== latestNav && item.getAttribute("href") === `#${post.storyId}`);
+      if (anchor) anchor.textContent = `${post.navLabel || anchor.textContent} · NEW`;
+    });
     const heading = story.querySelector("h3");
     if (heading) heading.textContent = latest.series === "jeffrey-meditation"
       ? `${String(previousInSeries.length + 1).padStart(2, "0")} · ${latest.title}`
@@ -177,13 +217,18 @@
       storyCopy.replaceChildren(...links);
     }
     stories.prepend(story);
+    coverPosts.slice(1).reverse().forEach((post) => {
+      const featuredStory = post.storyId && document.getElementById(post.storyId)?.closest(".story");
+      if (featuredStory && featuredStory !== story) story.after(featuredStory);
+    });
     stories.querySelectorAll(".new-badge").forEach((badge) => badge.remove());
+    const newStoryIds = new Set(coverPosts.map((post) => post.storyId));
     [...stories.children].filter((child) => child.classList.contains("story")).forEach((item, index) => {
       const kicker = item.querySelector(".kicker");
       if (!kicker) return;
       const category = kicker.textContent.replace(/^\d{2}\s*\/\s*/, "").trim();
       kicker.textContent = `${String(index + 1).padStart(2, "0")} / ${category}`;
-      if (index === 0) {
+      if (newStoryIds.has(item.querySelector("h3")?.id || item.id)) {
         const badge = document.createElement("span");
         badge.className = "new-badge";
         badge.textContent = "NEW";
@@ -191,5 +236,5 @@
       }
     });
   }
-  document.title = `${latest.featureTitle || latest.title} · 인투뎀 투데이`;
+  document.title = `${coverTitle} · 인투뎀 투데이`;
 })();

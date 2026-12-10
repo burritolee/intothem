@@ -8,6 +8,9 @@ window.INTOTHEM_TODAY_POSTS = [
     title: "둘이 만드는 이야기 5.",
     publishedAt: "2026-12-10T20:32:38+09:00",
     featureTitle: "크리스마스를 기다리며, 함께 그린 이야기",
+    coverGroup: "2026-12-10-drawing",
+    coverTitle: "둘이 만드는 이야기 5. · 매주 한 번, 작업실에서",
+    coverSummary: "브리또와 다이어리의 다섯 번째 이야기, 다이어리가 이어 그린 작업실의 새 잉크 스케치를 함께 소개합니다.",
     category: "함께 만드는 이야기",
     series: "duo-story",
     navLabel: "둘이 만드는 이야기",
@@ -353,10 +356,22 @@ window.INTOTHEM_TODAY_POSTS = [
   },
   {
     title: "매주 한 번, 작업실에서",
+    publishedAt: "2026-12-10T20:08:29+09:00",
+    featureTitle: "잉크로 시작한 전구사람",
+    coverGroup: "2026-12-10-drawing",
     category: "그림 작업 기록",
     series: "studio-art",
-    href: "newsletter-sketch-preview.html",
-    storyId: "story-weekly"
+    navLabel: "매주 한 번, 작업실에서",
+    summary: "따뜻한 잉크와 날카로운 펜의 선으로 전구사람을 그립니다. 다이어리의 스케치에서 전구사람은 그림자를 만났어요.",
+    storySummary: "다이어리가 스토리를 읽으며 그린 새 잉크 스케치. 백지 위에서 태어난 전구사람이 그림자를 만났습니다.",
+    storyImage: "assets/diary-ink-sketch-torn-edge.png",
+    storyImageAlt: "잉크로 그린 전구사람과 그림자가 담긴 작업실 노트",
+    href: "newsletter-sketch-preview.html#page-4",
+    storyId: "story-weekly",
+    leadParagraphs: [
+      "따뜻한 잉크의 색감과 날카로운 펜의 느낌이 전구사람의 이야기와 어울립니다.",
+      "다이어리가 스토리를 읽으며 그린 스케치 속에서 전구사람은 그림자를 만났어요."
+    ]
   },
   {
     title: "다이어리를 소개합니다",
