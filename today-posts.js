@@ -5,6 +5,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "영원히 동일하신 예수 그리스도",
+    publishedAt: "2026-12-11T07:59:40+09:00",
+    featureTitle: "영원히 동일하신 예수 그리스도",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 10~12절에서 창조된 만물과 달리 영원히 변함없으신 예수 그리스도를 묵상합니다.",
+    storySummary: "시편 102편과 히브리서 13장 8절을 따라 영존하시고 동일하신 주님을 신뢰하는 삶을 생각합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-16.html",
+    storyId: "story-hebrews-unchanging",
+    leadParagraphs: [
+      "히브리서 1장 10~12절은 땅과 하늘을 지으신 그리스도의 영원하심을 전합니다.",
+      "창조된 만물은 옷처럼 낡아지지만 창조주이신 주님은 영존하십니다.",
+      "히브리 기자는 시편 102편을 인용하며 예수 그리스도의 변함없으심을 설명합니다.",
+      "주님께 닻을 내리면 자유롭게 탐색하고 학습하면서도 떠내려가지 않을 수 있습니다."
+    ]
+  },
+  {
     title: "둘이 만드는 이야기 5.",
     publishedAt: "2026-12-10T20:32:38+09:00",
     featureTitle: "크리스마스를 기다리며, 함께 그린 이야기",
