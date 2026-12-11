@@ -302,13 +302,15 @@ test("writer client uses per-tab OTP authentication through an Edge Function", a
         client: { from: (table) => query(table === "writer_profiles" ? { data: [], error: null } : noteResult) },
         fallbackBurritoProfile: { user_id: "burrito-static", display_name: "브리또", public_slug: "burrito-static", slot_number: 1 },
         fallbackBurritoNotes: archivedNotes,
+        publicDataAlert: { hidden: true },
+        publicDataMessage: { textContent: "" },
         window: { location: { search: "" } },
         URLSearchParams,
         noteKey: (note) => note.slug || note.id,
         publicDate: (note) => note.published_at || note.created_at,
         renderRooms() {}, renderFilters() {}, renderPublicNotes() {}
       });
-      vm.runInContext(`let profiles = []; let publicNotes = []; let activeAuthor = "all"; let publicDataUnavailable = false;\n${helpers}\nthis.run = loadPublicData; this.snapshot = () => ({ notes: publicNotes, unavailable: publicDataUnavailable });`, context);
+      vm.runInContext(`let profiles = []; let publicNotes = []; let activeAuthor = "all"; let publicDataUnavailable = false; let publicDataIncomplete = false;\n${helpers}\nthis.run = loadPublicData; this.snapshot = () => ({ notes: publicNotes, unavailable: publicDataUnavailable, incomplete: publicDataIncomplete, alertHidden: publicDataAlert.hidden, alertText: publicDataMessage.textContent });`, context);
       await context.run();
       return context.snapshot();
     }
@@ -317,16 +319,22 @@ test("writer client uses per-tab OTP authentication through an Edge Function", a
     const failed = await scenario({ data: null, error: { code: "PGRST200" } }, archived);
     assert.equal(failed.notes.length, archived.length, "an unfamiliar read error must still show archived public notes");
     assert.equal(failed.unavailable, false);
+    assert.equal(failed.incomplete, true, "archived notes must not hide a remote read failure");
+    assert.equal(failed.alertHidden, false);
+    assert.match(failed.alertText, /보관된 글 4편만 표시/);
     assert.equal(failed.notes[0].writer_profiles.display_name, "브리또");
 
     const remote = { id: "remote-note", slug: "remote-note", author_id: "burrito-static", title: "새 공개 글", content: "본문", created_at: "2026-11-11T00:00:00+09:00" };
     const succeeded = await scenario({ data: [remote], error: null }, archived);
     assert.equal(succeeded.notes.length, 1, "a successful query must not mix archived notes back in");
     assert.equal(succeeded.notes[0].id, remote.id);
+    assert.equal(succeeded.incomplete, false);
+    assert.equal(succeeded.alertHidden, true);
 
     const unavailable = await scenario({ data: null, error: { code: "PGRST200" } }, []);
     assert.equal(unavailable.notes.length, 0);
     assert.equal(unavailable.unavailable, true, "an error remains visible when no archived notes exist");
+    assert.equal(unavailable.incomplete, true);
   });
 
   await t.test("CRUD always scopes private work to the recognized writer", () => {

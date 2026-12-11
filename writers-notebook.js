@@ -22,6 +22,9 @@
   const roomGrid = document.querySelector("#writer-room-grid");
   const filter = document.querySelector("#note-filter");
   const publicList = document.querySelector("#public-note-list");
+  const publicDataAlert = document.querySelector("#public-data-alert");
+  const publicDataMessage = document.querySelector("#public-data-message");
+  const publicDataRetry = document.querySelector("#public-data-retry");
   const writerWriteButton = document.querySelector("#writer-write-button");
   const writerCodeDialog = document.querySelector("#writer-code-dialog");
   const writerCodeForm = document.querySelector("#writer-code-form");
@@ -51,6 +54,7 @@
   let activeAuthor = "all";
   let desiredSessionUserId = null;
   let publicDataUnavailable = false;
+  let publicDataIncomplete = false;
 
   const fallbackBurritoProfile = {
     user_id: "burrito-static",
@@ -59,7 +63,7 @@
     slot_number: 1,
     bio: "브리또의 공개 습작"
   };
-  const roomNames = { 1: "브리또", 2: "하나로 샴푸", 4: "노기의 춤" };
+  const roomNames = { 1: "브리또", 2: "하나로 샴푸", 3: "시연하다", 4: "노기의 춤" };
   const fallbackBurritoNotes = Array.isArray(window.BURRITO_PUBLIC_NOTES) ? window.BURRITO_PUBLIC_NOTES : [];
 
   function setMessage(element, message, type) {
@@ -156,9 +160,11 @@
       const copy = document.createElement("p");
       number.textContent = String(slot).padStart(2, "0");
       name.textContent = writerDisplayName(profile) || roomNames[slot] || `작가 ${String(slot).padStart(2, "0")}`;
-      copy.textContent = profile
-        ? (count ? `공개된 글 ${count}편` : "아직 공개된 글이 없습니다.")
-        : "작가를 기다리고 있습니다.";
+      copy.textContent = publicDataIncomplete
+        ? (count ? `현재 보이는 글 ${count}편` : "글 목록을 불러오지 못했습니다.")
+        : profile
+          ? (count ? `공개된 글 ${count}편` : "아직 공개된 글이 없습니다.")
+          : "작가를 기다리고 있습니다.";
       room.append(number, name, copy);
       if (profile) {
         const selectRoom = () => selectAuthor(profile.user_id);
@@ -201,7 +207,7 @@
   function renderPublicNotes() {
     const notes = activeAuthor === "all" ? publicNotes : publicNotes.filter((note) => note.author_id === activeAuthor);
     if (!notes.length) {
-      emptyBox(publicList, publicDataUnavailable ? "공개된 글을 불러오지 못했습니다. 잠시 후 다시 시도해주세요." : "아직 공개된 습작이 없습니다.");
+      emptyBox(publicList, publicDataIncomplete ? "공개된 글을 불러오지 못했습니다. 잠시 후 다시 시도해주세요." : "아직 공개된 습작이 없습니다.");
       return;
     }
     publicList.replaceChildren();
@@ -273,6 +279,15 @@
     const fallbackNotes = noteError ? normalizeFallbackNotes(burritoProfile) : [];
     const remoteNotes = noteError ? [] : (noteData || []);
     publicDataUnavailable = Boolean(noteError && fallbackNotes.length === 0);
+    publicDataIncomplete = Boolean(profileError || noteError);
+    publicDataAlert.hidden = !publicDataIncomplete;
+    publicDataMessage.textContent = noteError
+      ? fallbackNotes.length
+        ? `새로 올린 글을 불러오지 못했습니다. 현재 보관된 글 ${fallbackNotes.length}편만 표시하고 있습니다.`
+        : "공개된 글을 불러오지 못했습니다. 잠시 후 다시 시도해주세요."
+      : profileError
+        ? "작가 정보를 불러오지 못했습니다. 잠시 후 다시 시도해주세요."
+        : "";
     const remoteSlugs = new Set(remoteNotes.map(noteKey));
     publicNotes = [
       ...remoteNotes,
@@ -527,6 +542,14 @@
 
   client.auth.onAuthStateChange((_event, session) => {
     window.setTimeout(() => applySession(session), 0);
+  });
+  publicDataRetry.addEventListener("click", async () => {
+    publicDataRetry.disabled = true;
+    try {
+      await loadPublicData();
+    } finally {
+      publicDataRetry.disabled = false;
+    }
   });
   loadPublicData();
   client.auth.getSession().then(({ data }) => applySession(data.session));

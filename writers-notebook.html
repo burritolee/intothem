@@ -12,10 +12,10 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="service-pages.css">
   <link rel="stylesheet" href="service-nav.css?v=20260818-4">
-  <link rel="stylesheet" href="writers-notebook.css?v=20261119-1">
+  <link rel="stylesheet" href="writers-notebook.css?v=20261211-1">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="writers-public-notes.js?v=20260826-1" defer></script>
-  <script src="writers-notebook.js?v=20261119-1" defer></script>
+  <script src="writers-notebook.js?v=20261211-1" defer></script>
   <link rel="stylesheet" href="gothic-overrides.css?v=20260918-1">
 </head>
 <body class="service-page writers-page">
@@ -37,6 +37,7 @@
     </section>
     <section class="public-notes" aria-labelledby="public-notes-title">
       <div class="writers-section-heading"><p>OPEN NOTE</p><h2 id="public-notes-title">독자에게 열린 글</h2><span>작가가 공개를 선택한 습작만 이곳에 나타납니다.</span></div>
+      <div class="public-data-alert" id="public-data-alert" role="status" hidden><p id="public-data-message"></p><button id="public-data-retry" type="button">다시 불러오기</button></div>
       <div class="note-filter" id="note-filter" aria-label="작가별 글 보기"><button type="button" class="is-active" data-author="all">전체</button></div>
       <div class="public-note-list" id="public-note-list" aria-live="polite"><div class="writers-empty"><p>공개된 글을 불러오는 중입니다.</p></div></div>
     </section>
