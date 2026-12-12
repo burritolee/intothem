@@ -5,6 +5,26 @@
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "우편에 앉으신 주님과 섬기는 천사들",
+    publishedAt: "2026-12-12T11:32:57+09:00",
+    featureTitle: "우편에 앉으신 주님과 섬기는 천사들",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 1장 13~14절에서 하나님의 우편에 앉으신 그리스도와 성도를 섬기는 천사들을 묵상합니다.",
+    storySummary: "시편 110편의 말씀을 따라 우편에 앉으신 주님의 권세와 구원 얻을 후사를 섬기는 천사의 역할을 살펴봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-17.html",
+    storyId: "story-hebrews-angels-service",
+    leadParagraphs: [
+      "히브리서 1장 13절은 천사에게 주어지지 않은 하나님의 우편 자리를 그리스도께서 받으셨다고 전합니다.",
+      "히브리 기자는 시편 110편을 인용하며 그리스도의 권세와 완성된 구속 사역을 묵상합니다.",
+      "천사들은 구원 얻을 후사들을 섬기도록 보내진 영이라고 히브리서 1장 14절은 말합니다.",
+      "하나님의 자녀가 된 은혜를 돌아보며 그 신분에 걸맞은 삶을 다짐합니다."
+    ]
+  },
+  {
     title: "영원히 동일하신 예수 그리스도",
     publishedAt: "2026-12-11T07:59:40+09:00",
     featureTitle: "영원히 동일하신 예수 그리스도",
