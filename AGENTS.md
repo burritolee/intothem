@@ -14,6 +14,6 @@
 
 - 새 기사를 추가하는 작업에는 `today-posts.js`의 기사 기록도 반드시 포함한다. HTML 파일만 추가하고 끝내지 않는다.
 - 새 기록에는 시간대가 포함된 ISO 8601 `publishedAt`, `title`, 신문 첫 표제용 `featureTitle`, `category`, `series`, `summary`, `storyImage`, `storyImageAlt`, `href`, `storyId`, `leadParagraphs`를 적는다. `storyId`는 기사마다 고유하게 정한다.
-- 홈페이지 인투뎀 투데이 배너와 신문 첫 표제는 `today-headlines.js`가 발행일이 가장 늦은 기록으로 자동 갱신한다. 기사 등록 시 별도 요청을 기다리지 말고 두 화면의 표제, 사진, 링크를 확인한다.
+- 홈페이지 인투뎀 투데이 배너와 신문 첫 표제는 `today-headlines.js`가 관리한다. 현재는 사용자의 요청으로 `today-posts.js`의 `INTOTHEM_TODAY_PINNED_COVER_STORY_ID`에 지정된 기사를 고정한다. 사용자가 메인 타이틀을 바꿔 달라고 명시하기 전까지 이 값을 변경하거나 해제하지 않는다. 새 기사는 최신 카드와 이전 묵상 목록에 반영하고, 배너와 신문의 고정 표제·사진·링크가 유지되는지 확인한다.
 - 날짜가 없는 예전 기록은 기존 배열 순서를 유지한다. 새 기사에는 반드시 `publishedAt`을 적어 최신 기사 선택이 누락되지 않게 한다.
 

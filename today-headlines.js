@@ -9,7 +9,9 @@
     .map(({ post }) => post);
   const latest = posts[0];
   if (!latest) return;
-  const coverPost = posts.find((post) => post.featureOnCover !== false) || latest;
+  const coverPost = posts.find((post) => post.storyId === window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID)
+    || posts.find((post) => post.featureOnCover !== false)
+    || latest;
   const coverPosts = coverPost.coverGroup
     ? posts.filter((post) => post.featureOnCover !== false && post.coverGroup === coverPost.coverGroup)
     : [coverPost];

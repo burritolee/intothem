@@ -1,10 +1,32 @@
 /* 새 기사를 등록할 때 publishedAt(시간대 포함), 표제, 요약, 이미지, 링크를 함께 적습니다.
-   목록의 위치와 관계없이 publishedAt이 가장 늦은 기사가 첫 표제가 됩니다.
-   소개 기사를 유지할 새 기사에는 featureOnCover: false를 적습니다.
+   목록의 위치와 관계없이 publishedAt이 가장 늦은 기사가 최신 기사로 표시됩니다.
+   메인 타이틀은 아래 고정된 storyId를 따르며, 사용자 요청 전까지 바꾸지 않습니다.
+   고정 해제 후에도 첫 표제에서 제외할 기사는 featureOnCover: false를 적습니다.
    날짜가 없는 기존 기록은 현재 목록 순서를 유지합니다. 같은 꼭지는 같은 series를 사용합니다.
    각 꼭지의 최신 기사만 신문에 보이고 이전 기사는 "전 기사보기"로 연결됩니다.
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
+window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-hebrews-angels-service";
 window.INTOTHEM_TODAY_POSTS = [
+  {
+    title: "말씀에서 떠내려가지 않도록",
+    publishedAt: "2026-12-15T07:23:55+09:00",
+    featureTitle: "말씀에서 떠내려가지 않도록",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 1절을 따라 말씀에서 서서히 떠내려가지 않도록 주의하며 묵상합니다.",
+    storySummary: "하나님의 말씀에 주의를 기울이고 날마다 읽고 듣고 묵상하며 삶에 적용할 것을 나눕니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-19.html",
+    storyId: "story-hebrews-drift",
+    leadParagraphs: [
+      "히브리서 2장 1절은 들은 말씀에서 흘러 떠내려가지 않도록 주의하라고 권면합니다.",
+      "말씀을 읽고 듣고 공부하고 묵상하며 삶에 적용하는 일을 놓치지 말아야 합니다.",
+      "주님은 변치 않으시지만 우리가 말씀에서 멀어질 수 있음을 돌아봅니다.",
+      "포도나무에 붙어 있는 가지처럼 주님 안에 머물기를 기도합니다."
+    ]
+  },
   {
     title: "천사보다 크신 그리스도와 구원의 복음",
     publishedAt: "2026-12-14T10:54:10+09:00",
