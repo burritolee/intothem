@@ -1,9 +1,31 @@
 /* 새 기사를 등록할 때 publishedAt(시간대 포함), 표제, 요약, 이미지, 링크를 함께 적습니다.
    목록의 위치와 관계없이 publishedAt이 가장 늦은 기사가 첫 표제가 됩니다.
+   소개 기사를 유지할 새 기사에는 featureOnCover: false를 적습니다.
    날짜가 없는 기존 기록은 현재 목록 순서를 유지합니다. 같은 꼭지는 같은 series를 사용합니다.
    각 꼭지의 최신 기사만 신문에 보이고 이전 기사는 "전 기사보기"로 연결됩니다.
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
 window.INTOTHEM_TODAY_POSTS = [
+  {
+    title: "천사보다 크신 그리스도와 구원의 복음",
+    publishedAt: "2026-12-14T10:54:10+09:00",
+    featureTitle: "천사보다 크신 그리스도와 구원의 복음",
+    featureOnCover: false,
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "천사와 비교해 그리스도의 우월하심을 되새기고 히브리서 2장에 이어질 구원의 복음을 준비합니다.",
+    storySummary: "천사를 먼저 비교 대상으로 삼은 이유와 구약 말씀을 인용한 방식, 히브리서 2장 1~9절의 흐름을 살펴봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-18.html",
+    storyId: "story-hebrews-gospel-warning",
+    leadParagraphs: [
+      "히브리 기자가 천사를 그리스도와 먼저 비교한 까닭을 유대인의 시각에서 돌아봅니다.",
+      "구약의 말씀을 인용하며 그리스도의 우월하심을 설명한 접근 방법을 생각합니다.",
+      "히브리서 2장 1~4절은 구원의 복음에서 멀어져서는 안 된다고 경고합니다.",
+      "이어지는 5~9절을 앞두고 본문을 읽으며 받은 은혜를 나눕니다."
+    ]
+  },
   {
     title: "우편에 앉으신 주님과 섬기는 천사들",
     publishedAt: "2026-12-12T11:32:57+09:00",

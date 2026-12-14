@@ -9,16 +9,17 @@
     .map(({ post }) => post);
   const latest = posts[0];
   if (!latest) return;
-  const coverPosts = latest.coverGroup
-    ? posts.filter((post) => post.coverGroup === latest.coverGroup)
-    : [latest];
+  const coverPost = posts.find((post) => post.featureOnCover !== false) || latest;
+  const coverPosts = coverPost.coverGroup
+    ? posts.filter((post) => post.featureOnCover !== false && post.coverGroup === coverPost.coverGroup)
+    : [coverPost];
   const hasMultipleCoverStories = coverPosts.length > 1;
   const coverTitle = hasMultipleCoverStories
-    ? latest.coverTitle || coverPosts.map((post) => post.title).join(" · ")
-    : latest.featureTitle || latest.title;
+    ? coverPost.coverTitle || coverPosts.map((post) => post.title).join(" · ")
+    : coverPost.featureTitle || coverPost.title;
   const coverSummary = hasMultipleCoverStories
-    ? latest.coverSummary || coverPosts.map((post) => post.summary).join(" ")
-    : latest.summary;
+    ? coverPost.coverSummary || coverPosts.map((post) => post.summary).join(" ")
+    : coverPost.summary;
   const previousInSeries = latest.series
     ? posts.slice(1).filter((post) => post.series === latest.series)
     : [];
@@ -33,10 +34,10 @@
   };
 
   // 로컬 홈페이지의 인투뎀 투데이 진입 영역.
-  setText(".today-feature-series", latest.category);
+  setText(".today-feature-series", coverPost.category);
   setText(".today-feature-title", coverTitle);
   setText(".today-feature-desc", coverSummary);
-  setHref(".today-feature-link", latest.href);
+  setHref(".today-feature-link", coverPost.href);
   setText(".now-today-feature strong", coverTitle);
 
   // 인투뎀 투데이의 첫 표제와 기사 소개를 한 기록에서 함께 갱신합니다.
@@ -68,14 +69,14 @@
       });
       leadCopy.replaceChildren(...features);
     } else {
-      const paragraphs = (latest.leadParagraphs || []).map((text) => {
+      const paragraphs = (coverPost.leadParagraphs || []).map((text) => {
         const p = document.createElement("p");
         p.textContent = text;
         return p;
       });
       const link = document.createElement("a");
       link.className = "read-link";
-      link.href = latest.href;
+      link.href = coverPost.href;
       link.textContent = "첫 기사 읽기";
       leadCopy.replaceChildren(...paragraphs, link);
     }
@@ -222,7 +223,7 @@
       if (featuredStory && featuredStory !== story) story.after(featuredStory);
     });
     stories.querySelectorAll(".new-badge").forEach((badge) => badge.remove());
-    const newStoryIds = new Set(coverPosts.map((post) => post.storyId));
+    const newStoryIds = new Set([...coverPosts, latest].map((post) => post.storyId));
     [...stories.children].filter((child) => child.classList.contains("story")).forEach((item, index) => {
       const kicker = item.querySelector(".kicker");
       if (!kicker) return;
