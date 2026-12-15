@@ -186,10 +186,9 @@
       const links = [description, link];
       story.querySelector(".meditation-archive")?.remove();
       if (latest.series === "jeffrey-meditation" && previousInSeries.length) {
-        const archive = document.createElement("nav");
+        const archive = document.createElement("details");
         archive.className = "meditation-archive";
-        archive.setAttribute("aria-label", "이전 묵상 목록");
-        const heading = document.createElement("h4");
+        const heading = document.createElement("summary");
         heading.textContent = "이전 묵상";
         const list = document.createElement("ol");
         previousInSeries.forEach((previousPost, index) => {

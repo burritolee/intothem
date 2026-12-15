@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-hebrews-angels-service";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "이같이 큰 구원을 등한히 여기지 않도록",
+    publishedAt: "2026-12-16T06:12:57+09:00",
+    featureTitle: "이같이 큰 구원을 등한히 여기지 않도록",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 2~4절을 따라 큰 구원의 복음과 그 증인의 사명을 묵상합니다.",
+    storySummary: "주님이 전하신 구원의 말씀을 제자들의 증언과 하나님의 표적이 확증한 것을 돌아봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-20.html",
+    storyId: "story-hebrews-great-salvation",
+    leadParagraphs: [
+      "히브리서 2장 2~4절은 천사를 통해 전해진 말씀과 그리스도께서 직접 전하신 큰 구원을 살펴봅니다.",
+      "제자들의 증언과 하나님께서 보이신 표적과 기사와 능력을 돌아봅니다.",
+      "복음을 전할 증인으로 부름받은 우리 자신의 사명을 생각합니다."
+    ]
+  },
+  {
     title: "말씀에서 떠내려가지 않도록",
     publishedAt: "2026-12-15T07:23:55+09:00",
     featureTitle: "말씀에서 떠내려가지 않도록",

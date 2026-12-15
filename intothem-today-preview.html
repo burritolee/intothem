@@ -520,7 +520,11 @@
     .story .previous-article-link:focus-visible::after { background:#e5e8df; border-color:var(--ink); transform:translateX(2px); }
     /* 이전 묵상은 사진 아래 전체 폭에서 차분하게 이어집니다. */
     .story .meditation-archive { grid-column:1 / -1; grid-row:auto; width:100%; margin-top:22px; border-top:1px solid var(--rule); }
-    .meditation-archive h4 { margin:0; padding:14px 0 9px; color:var(--muted); font:600 12px/1.5 var(--sans); letter-spacing:.04em; }
+    .meditation-archive summary { display:flex; align-items:center; justify-content:space-between; min-height:44px; padding:14px 0; color:var(--muted); font:600 12px/1.5 var(--sans); letter-spacing:.04em; cursor:pointer; list-style:none; }
+    .meditation-archive summary::-webkit-details-marker { display:none; }
+    .meditation-archive summary::after { content:"⌄"; font:20px/1 var(--sans); transition:transform .2s ease; }
+    .meditation-archive[open] summary::after { transform:rotate(180deg); }
+    .meditation-archive summary:focus-visible { outline:2px solid #59725f; outline-offset:3px; }
     .meditation-archive ol { list-style:none; margin:0; padding:0; }
     .meditation-archive li + li { border-top:1px solid rgba(65,65,55,.14); }
     .meditation-archive a { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:44px; padding:10px 0; color:var(--ink); font:400 14px/1.65 var(--sans); text-decoration:none; word-break:keep-all; }
@@ -551,7 +555,7 @@
     </div>
     <nav class="section-index" aria-label="이번 호의 꼭지">
       <a href="#lead-title">이번 주 표지</a>
-      <a id="latest-nav" href="#story-hebrews-drift">매일묵상 · NEW</a>
+      <a id="latest-nav" href="#story-hebrews-great-salvation">매일묵상 · NEW</a>
       <a href="#story-duo">둘이 만드는 이야기</a>
       <a href="#story-weekly">매주 한 번, 작업실에서</a>
       <a href="#story-snake">책 만드는 중</a>
@@ -576,17 +580,18 @@
 
     <section aria-label="기사 목록">
       <div class="stories">
-        <article class="story" data-series="jeffrey-meditation" aria-labelledby="story-hebrews-drift">
+        <article class="story" data-series="jeffrey-meditation" aria-labelledby="story-hebrews-great-salvation">
           <p class="kicker">01 / 매일묵상 · 제프리 장로 <span class="new-badge">NEW</span></p>
-          <h3 id="story-hebrews-drift">19 · 말씀에서 떠내려가지 않도록</h3>
+          <h3 id="story-hebrews-great-salvation">20 · 이같이 큰 구원을 등한히 여기지 않도록</h3>
           <figure class="story-figure meditation-illustration"><span class="photo-motion"><img src="assets/intothem-today-meditation-photo-line.png" width="1451" height="1084" alt="호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진" loading="lazy" decoding="async"></span></figure>
           <div class="story-copy">
-            <p>하나님의 말씀에 주의를 기울이고 날마다 읽고 듣고 묵상하며 삶에 적용할 것을 나눕니다.</p>
-            <a class="read-link" href="today-jeffrey-hebrews-19.html">기사 읽기</a>
+            <p>주님이 전하신 구원의 말씀을 제자들의 증언과 하나님의 표적이 확증한 것을 돌아봅니다.</p>
+            <a class="read-link" href="today-jeffrey-hebrews-20.html">기사 읽기</a>
           </div>
-          <nav class="meditation-archive" aria-label="이전 묵상 목록">
-            <h4>이전 묵상</h4>
+          <details class="meditation-archive">
+            <summary>이전 묵상</summary>
             <ol>
+              <li><a href="today-jeffrey-hebrews-19.html"><span>19 · 말씀에서 떠내려가지 않도록</span><span class="meditation-archive-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="today-jeffrey-hebrews-18.html"><span>18 · 천사보다 크신 그리스도와 구원의 복음</span><span class="meditation-archive-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="today-jeffrey-hebrews-17.html"><span>17 · 우편에 앉으신 주님과 섬기는 천사들</span><span class="meditation-archive-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="today-jeffrey-hebrews-16.html"><span>16 · 영원히 동일하신 예수 그리스도</span><span class="meditation-archive-arrow" aria-hidden="true">→</span></a></li>
@@ -606,7 +611,7 @@
               <li><a href="today-jeffrey-hebrews-02.html"><span>02 · 히브리서의 이름과 그 사람들</span><span class="meditation-archive-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="today-jeffrey-hebrews.html"><span>01 · 로마서에서 히브리서로</span><span class="meditation-archive-arrow" aria-hidden="true">→</span></a></li>
             </ol>
-          </nav>
+          </details>
         </article>
         <article class="story" data-series="duo-story" aria-labelledby="story-duo">
           <p class="kicker">02 / 함께 만드는 이야기</p>
@@ -673,8 +678,8 @@
       <span>인투뎀의 한 주를 전합니다</span>
     </footer>
   </main>
-  <script src="today-posts.js"></script>
-  <script src="today-headlines.js"></script>
+  <script src="today-posts.js?v=20261216-1"></script>
+  <script src="today-headlines.js?v=20261216-1"></script>
   <script src="today-layout.js"></script>
 </body>
 </html>
