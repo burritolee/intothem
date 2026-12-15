@@ -5,7 +5,7 @@
    날짜가 없는 기존 기록은 현재 목록 순서를 유지합니다. 같은 꼭지는 같은 series를 사용합니다.
    각 꼭지의 최신 기사만 신문에 보이고 이전 기사는 "전 기사보기"로 연결됩니다.
    새로운 꼭지는 새 series를 사용하면 신문에 새 칸이 생깁니다. */
-window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-hebrews-angels-service";
+window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
     title: "이같이 큰 구원을 등한히 여기지 않도록",
@@ -110,7 +110,7 @@ window.INTOTHEM_TODAY_POSTS = [
   {
     title: "둘이 만드는 이야기 5.",
     publishedAt: "2026-12-10T20:32:38+09:00",
-    featureTitle: "크리스마스를 기다리며, 함께 그린 이야기",
+    featureTitle: "둘이 만드는 이야기",
     coverGroup: "2026-12-10-drawing",
     coverTitle: "둘이 만드는 이야기 5. · 매주 한 번, 작업실에서",
     coverSummary: "브리또와 다이어리의 다섯 번째 이야기, 다이어리가 이어 그린 작업실의 새 잉크 스케치를 함께 소개합니다.",

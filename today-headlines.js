@@ -9,10 +9,11 @@
     .map(({ post }) => post);
   const latest = posts[0];
   if (!latest) return;
-  const coverPost = posts.find((post) => post.storyId === window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID)
+  const pinnedCoverPost = posts.find((post) => post.storyId === window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID);
+  const coverPost = pinnedCoverPost
     || posts.find((post) => post.featureOnCover !== false)
     || latest;
-  const coverPosts = coverPost.coverGroup
+  const coverPosts = pinnedCoverPost ? [coverPost] : coverPost.coverGroup
     ? posts.filter((post) => post.featureOnCover !== false && post.coverGroup === coverPost.coverGroup)
     : [coverPost];
   const hasMultipleCoverStories = coverPosts.length > 1;
