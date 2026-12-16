@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "복음의 증인으로 살아가기",
+    publishedAt: "2026-12-17T06:25:27+09:00",
+    featureTitle: "복음의 증인으로 살아가기",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "예수 그리스도의 복음을 전하는 증인의 삶과 부활의 소망을 묵상합니다.",
+    storySummary: "제자들과 사도들의 증언을 따라, 오늘 우리에게 이어지는 복음의 증인이라는 사명을 돌아봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-21.html",
+    storyId: "story-hebrews-witness-life",
+    leadParagraphs: [
+      "예수 그리스도께서 직접 말씀하신 구원의 복음을 제자들과 사도들이 증언하였습니다.",
+      "증인의 삶에는 담대함이 필요하며 부활의 소망이 그 길을 붙듭니다.",
+      "우리도 오늘 복음을 전할 증인으로 살아가고 있는지 돌아봅니다."
+    ]
+  },
+  {
     title: "이같이 큰 구원을 등한히 여기지 않도록",
     publishedAt: "2026-12-16T06:12:57+09:00",
     featureTitle: "이같이 큰 구원을 등한히 여기지 않도록",
