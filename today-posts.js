@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "장차 오는 세상과 사람의 자리",
+    publishedAt: "2026-12-18T06:30:27+09:00",
+    featureTitle: "장차 오는 세상과 사람의 자리",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 5~6절을 따라 장차 오는 세상과 그 안에서 사람에게 맡기신 책임을 묵상합니다.",
+    storySummary: "장차 오는 세상을 천사가 아닌 사람에게 맡기시는 하나님의 뜻을 생각하며 ‘사람이 무엇이관대’라는 질문 앞에 섭니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-22.html",
+    storyId: "story-hebrews-world-to-come",
+    leadParagraphs: [
+      "하나님께서는 창조하신 만물을 다스리는 책임을 천사가 아닌 사람에게 주셨습니다.",
+      "그리스도 안에서 하나님의 가족이 된 성도는 장차 오는 세상에서도 주님과 함께할 것입니다.",
+      "‘사람이 무엇이관대’라는 히브리서의 질문을 묵상합니다."
+    ]
+  },
+  {
     title: "복음의 증인으로 살아가기",
     publishedAt: "2026-12-17T06:25:27+09:00",
     featureTitle: "복음의 증인으로 살아가기",
