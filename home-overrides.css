@@ -60,6 +60,9 @@
 .home-writers-notebook-photo img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 67%; filter:saturate(.74) contrast(.95); transition:transform .6s ease; }
 .home-writers-notebook-photo p { position:absolute; bottom:16px; left:18px; margin:0; padding:7px 9px; background:rgba(245,242,233,.84); color:#4d594f; font:8px/1.3 var(--mono); letter-spacing:.08em; backdrop-filter:blur(7px); }
 .home-writers-notebook-copy { display:flex; flex-direction:column; justify-content:center; padding:clamp(42px,6vw,82px); }
+.home-writers-notebook-label { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.home-writers-notebook-new { display:inline-flex; align-items:center; padding:3px 6px; border:1px solid #aab49b; background:rgba(255,255,255,.38); color:#526448; font:500 9px/1.2 var(--mono); letter-spacing:.12em; }
+.home-writers-notebook-new[hidden] { display:none; }
 .home-writers-notebook-copy h2 { margin:20px 0 30px; font:400 clamp(43px,5.4vw,74px)/1.06 var(--serif); letter-spacing:-.1em; }
 .home-writers-notebook-copy > p:not(.eyebrow) { max-width:410px; margin:0 0 42px; color:#526158; font:400 15px/1.9 var(--serif); }
 .home-writers-notebook-copy a { display:inline-flex; align-items:center; justify-content:space-between; align-self:flex-start; min-width:250px; gap:28px; padding:16px 18px; background:#66764c; color:#fff; font:500 12px/1.4 var(--sans); text-decoration:none; transition:background-color .25s ease,transform .25s ease; }
