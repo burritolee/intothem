@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "잠깐 낮아지신 예수님",
+    publishedAt: "2026-12-19T00:00:00+09:00",
+    featureTitle: "잠깐 낮아지신 예수님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 7~9절에서 잠깐 천사보다 낮아지시고 죽음의 고난을 받으신 예수님을 묵상합니다.",
+    storySummary: "사람으로 오셔서 죽음을 맛보신 예수님과, 그리스도 안에서 자녀 된 우리에게 주신 영광과 존귀를 돌아봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-23.html",
+    storyId: "story-hebrews-crowned-jesus",
+    leadParagraphs: [
+      "히브리서 2장 7~9절은 잠깐 천사보다 낮아지신 예수님을 전합니다.",
+      "예수님은 우리를 위해 죽음을 맛보시고 영광과 존귀로 관을 쓰셨습니다.",
+      "그리스도 안에서 하나님의 자녀가 된 은혜를 다시 묵상합니다."
+    ]
+  },
+  {
     title: "장차 오는 세상과 사람의 자리",
     publishedAt: "2026-12-18T06:30:27+09:00",
     featureTitle: "장차 오는 세상과 사람의 자리",
