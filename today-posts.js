@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "왜 그리스도께서 고난을 받으셨을까",
+    publishedAt: "2026-12-21T06:36:08+09:00",
+    featureTitle: "왜 그리스도께서 고난을 받으셨을까",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 10~18절을 앞두고, 그리스도께서 왜 사람으로 오셔서 고난과 죽음을 겪으셨는지 묻습니다.",
+    storySummary: "천사와 성도의 자리, 예수님께서 받으신 고난을 되짚으며 히브리서 2장 10절부터 읽을 준비를 합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-24.html",
+    storyId: "story-hebrews-suffering-question",
+    leadParagraphs: [
+      "히브리서 1장은 그리스도께서 천사보다 우월하신 이유를 설명합니다.",
+      "히브리서 2장으로 이어지며 그리스도의 고난과 죽음에 대한 질문을 만납니다.",
+      "대강절에 히브리서 2장 10~18절을 읽으며 사람으로 오신 이유를 묵상합니다."
+    ]
+  },
+  {
     title: "잠깐 낮아지신 예수님",
     publishedAt: "2026-12-19T00:00:00+09:00",
     featureTitle: "잠깐 낮아지신 예수님",
