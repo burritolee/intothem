@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "많은 아들을 영광으로 이끄시는 그리스도",
+    publishedAt: "2026-12-22T11:14:13+09:00",
+    featureTitle: "많은 아들을 영광으로 이끄시는 그리스도",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 10절을 따라 구원의 주가 고난을 받으시고 많은 사람을 영광으로 이끄시는 뜻을 묵상합니다.",
+    storySummary: "‘많은 아들’, ‘영광에 들어가게 하심’, ‘고난으로 말미암아 온전케 하심’을 하나씩 살펴봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-25.html",
+    storyId: "story-hebrews-many-sons-to-glory",
+    leadParagraphs: [
+      "히브리서 2장 10절은 하나님께서 많은 아들을 영광에 이르게 하시는 일을 전합니다.",
+      "그리스도께서 우리를 대신하여 고난을 받으시고 구원의 길을 먼저 가셨습니다.",
+      "말씀의 단어와 표현을 하나씩 살피며 하나님의 은혜를 묵상합니다."
+    ]
+  },
+  {
     title: "왜 그리스도께서 고난을 받으셨을까",
     publishedAt: "2026-12-21T06:36:08+09:00",
     featureTitle: "왜 그리스도께서 고난을 받으셨을까",
