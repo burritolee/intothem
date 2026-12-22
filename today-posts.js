@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "형제라 부르시기를 부끄러워하지 않으시는 주님",
+    publishedAt: "2026-12-23T08:12:48+09:00",
+    featureTitle: "형제라 부르시기를 부끄러워하지 않으시는 주님",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 11~13절을 따라 그리스도와 성도가 하나님의 한 가족이 된 은혜를 묵상합니다.",
+    storySummary: "그리스도께서 성도를 형제자매라 부르시는 은혜와 성탄절의 기쁨을 함께 돌아봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-26.html",
+    storyId: "story-hebrews-one-family",
+    leadParagraphs: [
+      "거룩하게 하시는 그리스도와 거룩하게 된 성도는 하나님께 속한 한 가족입니다.",
+      "히브리서 기자가 인용한 시편과 이사야의 말씀을 따라 형제자매라 부르시는 은혜를 묵상합니다.",
+      "성탄절에 우리를 하나님의 가족으로 맞으신 주님께 감사와 찬양을 드립니다."
+    ]
+  },
+  {
     title: "많은 아들을 영광으로 이끄시는 그리스도",
     publishedAt: "2026-12-22T11:14:13+09:00",
     featureTitle: "많은 아들을 영광으로 이끄시는 그리스도",
