@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "죽음의 두려움에서 놓아 주신 그리스도",
+    publishedAt: "2026-12-24T08:10:00+09:00",
+    featureTitle: "죽음의 두려움에서 놓아 주신 그리스도",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 14~15절을 따라 그리스도께서 사망의 권세를 물리치시고 우리를 죽음의 두려움에서 놓아 주신 은혜를 묵상합니다.",
+    storySummary: "우리와 같이 혈육을 가지시고 죽음으로 사망의 권세를 깨뜨리신 그리스도를 묵상합니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-27.html",
+    storyId: "story-hebrews-freedom-from-death",
+    leadParagraphs: [
+      "그리스도께서는 우리와 같은 혈육을 가지고 오셔서 죄 없이 죽음을 당하셨습니다.",
+      "그 죽음으로 사망의 권세를 잡은 마귀의 힘을 제거하셨습니다.",
+      "그리스도 안에서 죽음의 두려움에 매여 살지 않을 자유를 묵상합니다."
+    ]
+  },
+  {
     title: "형제라 부르시기를 부끄러워하지 않으시는 주님",
     publishedAt: "2026-12-23T08:12:48+09:00",
     featureTitle: "형제라 부르시기를 부끄러워하지 않으시는 주님",
