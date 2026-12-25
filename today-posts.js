@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "아브라함의 자손을 붙들어 주시는 그리스도",
+    publishedAt: "2026-12-25T10:40:49+09:00",
+    featureTitle: "아브라함의 자손을 붙들어 주시는 그리스도",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 16절을 따라 그리스도께서 천사가 아닌 아브라함의 자손을 붙들어 주시려고 오신 은혜를 묵상합니다.",
+    storySummary: "성탄절에 사람의 모습으로 오신 그리스도의 은혜와 다시 오실 주님을 맞을 준비를 돌아봅니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-28.html",
+    storyId: "story-hebrews-helping-abraham-descendants",
+    leadParagraphs: [
+      "히브리서 2장 16절은 그리스도께서 아브라함의 자손을 붙들어 주려 하셨다고 전합니다.",
+      "천사가 아닌 사람의 모습으로 오신 예수 그리스도의 은혜를 생각합니다.",
+      "성탄절에 감사로 주님을 맞고 다시 오실 주님을 기다립니다."
+    ]
+  },
+  {
     title: "죽음의 두려움에서 놓아 주신 그리스도",
     publishedAt: "2026-12-24T08:10:00+09:00",
     featureTitle: "죽음의 두려움에서 놓아 주신 그리스도",
