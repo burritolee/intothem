@@ -8,6 +8,25 @@
 window.INTOTHEM_TODAY_PINNED_COVER_STORY_ID = "story-duo";
 window.INTOTHEM_TODAY_POSTS = [
   {
+    title: "자비하고 충성된 대제사장, 예수 그리스도",
+    publishedAt: "2026-12-26T07:12:32+09:00",
+    featureTitle: "자비하고 충성된 대제사장, 예수 그리스도",
+    category: "제프리 장로님의 매일묵상",
+    series: "jeffrey-meditation",
+    navLabel: "매일묵상",
+    summary: "히브리서 2장 17~18절을 따라 사람이 되신 그리스도의 자비와 충성, 시험받는 이들을 도우시는 은혜를 묵상합니다.",
+    storySummary: "사람과 같이 되시고 죄 없이 시험을 겪으신 예수님께서 우리의 고통을 이해하고 도우신다는 말씀을 나눕니다.",
+    storyImage: "assets/intothem-today-meditation-photo-line.png",
+    storyImageAlt: "호숫가 풍경을 배경으로 제프리 장로님을 선화로 표현한 사진",
+    href: "today-jeffrey-hebrews-29.html",
+    storyId: "story-hebrews-merciful-high-priest",
+    leadParagraphs: [
+      "히브리서 2장 17절은 그리스도께서 형제들과 같이 되셔서 자비하고 충성된 대제사장이 되셨다고 전합니다.",
+      "예수님께서는 시험을 겪으셨지만 죄를 짓지 않으셨습니다.",
+      "우리의 고통과 유혹을 아시고 도우시는 주님께 기도합니다."
+    ]
+  },
+  {
     title: "아브라함의 자손을 붙들어 주시는 그리스도",
     publishedAt: "2026-12-25T10:40:49+09:00",
     featureTitle: "아브라함의 자손을 붙들어 주시는 그리스도",
