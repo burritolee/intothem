@@ -7,7 +7,7 @@
 <title>Intothem Books — 출판 제작·가격 안내</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -278,7 +278,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
     <div class="advantage-grid">
       <div class="adv-item">
         <span class="adv-num">01</span>
-        <div><p class="adv-label">편집·디자인 40% 할인</p><p class="adv-desc">대표가 직접 편집디자이너로 작업해 외주 없이 시장가의 60%에 제공. 전체 비용 시장가의 절반 이하 수준.</p></div>
+        <div><p class="adv-label">대표가 직접 편집·디자인</p><p class="adv-desc">대표가 직접 편집과 디자인을 진행하며, 원고와 작업 범위에 맞춰 비용을 안내합니다.</p></div>
       </div>
       <div class="adv-item">
         <span class="adv-num">02</span>
@@ -298,58 +298,23 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
       </div>
       <div class="adv-item">
         <span class="adv-num">06</span>
-        <div><p class="adv-label">투명한 가격 구조</p><p class="adv-desc">운영비가 무엇에 쓰이는지, 디자인 비용이 왜 절반인지 모두 공개. 저자가 납득하고 의뢰할 수 있는 구조.</p></div>
+        <div><p class="adv-label">투명한 가격 구조</p><p class="adv-desc">제작 서비스와 인쇄비를 구분하여 항목별 비용을 안내합니다.</p></div>
       </div>
     </div>
 
-  <div class="ebook-section">
+  <div class="ebook-section"><div style="background:var(--paper2);border-radius:var(--rl);padding:24px 28px;margin-bottom:32px;">
+    <p class="ebook-title">종이책 제작비 예시</p><p class="ebook-note">신국판 200쪽 · 텍스트 중심 원고 기준 · 부가세 별도</p>
+    <table class="ebook-table"><thead><tr><th>항목</th><th class="col-i">INTOTHEM BOOKS</th><th>안내</th></tr></thead><tbody>
+    <tr><td class="item">본문 편집디자인</td><td class="col-i">약 63만원</td><td>본문 조판 및 지면 디자인</td></tr>
+    <tr><td class="item">표지 디자인</td><td class="col-i">약 30만원</td><td>기본 표지 디자인</td></tr>
+    <tr><td class="item">교정·교열</td><td class="col-i">약 91만원</td><td>외주 실비 예시, 원고에 따라 변동</td></tr>
+    <tr><td class="item">운영비</td><td class="col-i">약 19만원</td><td>디자인비 합계의 20%, 최소 15만원</td></tr>
+    <tr class="total"><td class="item">제작 서비스 합계</td><td class="col-i">약 203만원</td><td>위 항목 모두 진행 시</td></tr></tbody></table>
+    <p class="ebook-note">운영비 18만 6천원과 합계 202만 6천원을 반올림했습니다. 부가세와 인쇄·제본비는 별도입니다.</p></div></div>
   <div style="background:var(--paper2);border-radius:var(--rl);padding:24px 28px;margin-bottom:32px;">
-    <p class="ebook-title">전자책(E-Book) 제작 비용 비교</p>
-    <p style="font-size:12px;color:var(--ink-f);margin-bottom:14px;">신국판 200p 흑백 기준</p>
-    <table class="ebook-table">
-      <thead>
-        <tr>
-          <th style="width:40%">항목</th>
-          <th class="col-g" style="width:30%">일반 출판사</th>
-          <th class="col-i" style="width:30%">INTOTHEM BOOKS</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="item">교정·교열 (초교+재교)</td>
-          <td class="col-g">약 91만원</td>
-          <td class="col-i">약 91만원 <span style="font-size:10px;color:var(--ink-f)">(실비)</span></td>
-        </tr>
-        <tr>
-          <td class="item">본문 편집디자인</td>
-          <td class="col-g">약 105만원</td>
-          <td class="col-i">약 63만원 <span style="font-size:10px;color:var(--ink-f)">(40% 할인)</span></td>
-        </tr>
-        <tr>
-          <td class="item">표지 디자인</td>
-          <td class="col-g">약 50만원</td>
-          <td class="col-i">약 30만원 <span style="font-size:10px;color:var(--ink-f)">(40% 할인)</span></td>
-        </tr>
-        <tr>
-          <td class="item">운영비</td>
-          <td class="col-g col-i" style="color:var(--ink-f)">마진 30% 포함</td>
-          <td class="col-i">약 19만원 <span style="font-size:10px;color:var(--ink-f)">(디자인 기준 20%)</span></td>
-        </tr>
-        <tr>
-          <td class="item">마진</td>
-          <td class="col-g">약 74만원 <span style="font-size:10px">(30%)</span></td>
-          <td class="col-i" style="text-decoration:line-through;opacity:.4">—</td>
-        </tr>
-        <tr class="total">
-          <td class="item">합계</td>
-          <td class="col-g">약 320만원</td>
-          <td class="col-i">약 203만원 <span class="ebook-saving">37% 절감</span></td>
-        </tr>
-      </tbody>
-    </table>
-
-  </div>
-  </div>
+    <p class="ebook-title">사진이 포함된 본문 편집</p><p class="ebook-note">저자가 선별한 사진이 포함된 쪽당 기본 편집비에 1,800원이 추가됩니다. 부가세 별도.</p>
+    <p class="ebook-note">사진 배치와 간단한 밝기·색감 조정이 포함됩니다. 한 쪽에 사진이 여러 장 들어가도 기본적인 배치 범위라면 한 쪽으로 계산합니다. 복원·합성, 사진 선별 대행 및 복잡한 화보형 디자인은 별도 협의합니다.</p>
+    <p class="ebook-note">사진 작업비는 운영비 계산에 포함되며 컬러 인쇄비는 별도입니다.</p></div>
     <div class="adv-tip" style="display:flex;gap:14px;padding:14px 16px;margin-top:12px;border-radius:var(--r);">
       <span style="font-size:14px;flex-shrink:0;padding-top:1px;">💡</span>
       <div>
@@ -357,7 +322,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
         <p class="adv-desc" style="color:var(--green);font-size:12px;">편집·디자인 또는 교정·교열을 직접 진행하면 해당 비용을 절감할 수 있습니다. 단, 디자인 직접 진행 시 <span style="font-weight:500;color:var(--green);">인디자인(.indd) 또는 인쇄용 PDF</span> 완성 파일 납품이 조건입니다.</p>
         <p style="font-size:11px;color:#7a4a10;background:#fdf0e0;border-radius:var(--r);padding:10px 12px;margin-top:10px;line-height:1.8;border-left:2.5px solid #c87820;"><span style="font-weight:500;color:#5a3008;">단, 품질 기준 미달 시 진행 불가</span> — intothem books의 이름으로 출판되는 책인 만큼, 디자인 완성도가 출판 수준에 미치지 못한다고 판단될 경우 그대로 진행하기 어렵습니다. 이 경우 편집·디자인 서비스를 이용하시거나 수정 후 재납품하셔야 합니다.</p>
         <div style="margin-top:12px;padding-top:12px;border-top:1px solid rgba(45,90,61,.2);">
-          <p style="font-size:11px;font-weight:500;color:var(--green);margin-bottom:6px;">전자책 기준 비용 절감 예시 (신국판 200p 흑백)</p>
+          <p style="font-size:11px;font-weight:500;color:var(--green);margin-bottom:6px;">종이책 기준 비용 절감 예시 (신국판 200p 텍스트 중심 · 부가세 별도)</p>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
             <div style="background:rgba(255,255,255,.5);border-radius:var(--r);padding:10px 12px;">
               <p style="font-size:10px;color:var(--green);margin-bottom:3px;">교정·교열 직접 진행 시</p>
@@ -394,26 +359,6 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
   </div>
   <p style="font-size:11px;color:var(--ink-f);margin-bottom:40px">· 전체 소요 기간은 원고 상태와 수정 횟수에 따라 달라지며, 평균 <strong style="color:var(--ink-l)">8~12주</strong> 내외입니다.</p>
 
-  <!-- PRODUCTION COST COMPARISON -->
-  <h2 class="compare-title">일반 출판사 <span class="compare-vs">vs</span> <span class="compare-en">INTOTHEM BOOKS</span></h2>
-  <div class="cat-row">
-    <button class="cat-tab active" onclick="setServiceCat('general',this)">일반문고</button>
-    <button class="cat-tab" onclick="setServiceCat('picture',this)">동화책</button>
-  </div>
-  <div class="sub-row" id="service-subtabs"></div>
-  <div class="notice warn" style="margin-bottom:20px;">아래 비교 금액은 제작 서비스 비용만 표시합니다. 인쇄·제본비는 포함되지 않습니다.</div>
-  <p class="sec-t">제작비 요약</p>
-  <div class="sc-grid" id="service-cards"></div>
-  <div class="legend">
-    <span><span class="ldot" style="background:#9a9a90"></span>일반 출판사</span>
-    <span><span class="ldot" style="background:#4a8a60"></span><span style="font-family:'Helvetica Neue',Arial,sans-serif;font-weight:500;font-size:10.5px;letter-spacing:-.02em;text-transform:uppercase;">INTOTHEM BOOKS</span></span>
-  </div>
-  <div class="chart-wrap"><canvas id="serviceChart"></canvas></div>
-  <p class="sec-t">항목별 제작비 비교</p>
-  <div class="bd-grid" id="service-breakdown"></div>
-  <p class="ops-note"><strong style="color:var(--green);font-weight:500">운영비</strong>는 편집·디자인과 표지 디자인 비용 합계의 20%이며, 최소 15만원이 적용됩니다.</p>
-  <p class="ops-note" style="margin-top:8px;border-left-color:var(--green-l);"><strong style="color:var(--green);font-weight:500">교정·교열</strong>은 원고 분량 기준으로 산출되며, 원고 상태에 따라 실제 비용이 달라질 수 있습니다.</p>
-
   <!-- ESTIMATOR -->
   <hr style="border:none;border-top:1px solid var(--bd);margin:40px 0">
   <p class="sec-t">제작비 대략 견적 받아보기</p>
@@ -424,7 +369,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
         <span class="est-label">판형</span>
         <select class="est-select" id="e-format" onchange="calcEst()">
           <option value="general">일반문고 (신국판)</option>
-          <option value="picture">동화책 (A4)</option>
+          <option value="picture">동화책 (A4) · 별도 상담</option>
         </select>
       </div>
       <div class="est-group">
@@ -433,6 +378,11 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
       </div>
     </div>
     <div class="est-grid" style="margin-bottom:24px;">
+      <div class="est-group">
+        <label class="est-label" for="e-photo">사진이 들어가는 쪽수</label>
+        <input class="est-input" type="number" id="e-photo" value="0" min="0" max="500" step="1" oninput="calcEst()">
+        <span style="font-size:11px;color:var(--ink-f)">저자 제공 사진 배치·간단한 보정 기준 · 쪽당 1,800원</span>
+      </div>
       <div class="est-group">
         <span class="est-label">교정·교열</span>
         <div class="est-toggle" id="e-proof">
@@ -443,7 +393,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
       <div class="est-group">
         <span class="est-label">편집·디자인</span>
         <div class="est-toggle" id="e-design">
-          <button class="on" onclick="setToggle('e-design',0);calcEst()">intothem 40% 할인</button>
+          <button class="on" onclick="setToggle('e-design',0);calcEst()">intothem 진행</button>
           <button onclick="setToggle('e-design',1);calcEst()">직접 진행</button>
         </div>
         <div class="est-cond" id="e-design-cond" style="display:none">
@@ -468,11 +418,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
       </div>
     </div>
     <div class="est-result-wrap">
-      <div class="est-result-general">
-        <p class="est-result-label">일반 출판사</p>
-        <div id="e-rows-g"></div>
-      </div>
-      <div class="est-result-intothem">
+      <div class="est-result-intothem" style="border-radius:var(--rl)">
         <p class="est-result-label">INTOTHEM BOOKS</p>
         <div id="e-rows-i"></div>
       </div>
@@ -509,7 +455,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
 
   <footer class="footer">
     <p>· 표시된 제작비에는 인쇄·제본비가 포함되지 않습니다.</p>
-    <p>· 편집·디자인 비용은 일반 시장가의 60% 적용입니다.</p>
+    <p>· 표시된 금액은 부가세 별도입니다.</p>
     <p>· 인쇄·제본비는 사양 확정 후 실제 인쇄소 견적으로 별도 안내됩니다.</p>
     <p>· 교정·교열은 외주 진행되며 원고 분량에 따라 달라질 수 있습니다.</p>
     <p>· intothem books &nbsp;|&nbsp; 문의: burrito73@naver.com</p>
@@ -517,63 +463,6 @@ body{background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-se
 </div>
 
 <script>
-const D={
-  general:{
-    tabs:[{l:'100p 흑백',c:'bw'},{l:'100p 컬러',c:'color'},{l:'200p 흑백',c:'bw'},{l:'200p 컬러',c:'color'},{l:'300p 흑백',c:'bw'},{l:'300p 컬러',c:'color'}],
-    spec:'신국판 152×225mm / 모조 80g 본문 / 스노우화이트 120g 표지 무광코팅 / 무선제본 / 200부',
-    items:[
-      {soft:{g:321,o:216},hard:{g:491,o:350},breakG:[{l:'교정·교열',v:'약 46만원'},{l:'본문 편집디자인',v:'60~80만원'},{l:'표지 디자인',v:'40~60만원'},{l:'인쇄·제본 200부',v:'80~100만원'},{l:'마진 30%',v:'60~80만원'},{l:'합계',v:'약 321만원'}],breakO:[{l:'교정·교열 (외주)',v:'46만원',b:null},{l:'본문 편집디자인',v:'42만원',b:'half'},{l:'표지 디자인',v:'30만원',b:'half'},{l:'인쇄·제본 200부',v:'85~105만원',b:null},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 216만원',b:null}]},
-      {soft:{g:401,o:299},hard:{g:571,o:431},breakG:[{l:'교정·교열',v:'약 46만원'},{l:'본문 편집디자인',v:'60~80만원'},{l:'표지 디자인',v:'40~60만원'},{l:'인쇄 4도 200부',v:'160~200만원'},{l:'마진 30%',v:'85~105만원'},{l:'합계',v:'약 401만원'}],breakO:[{l:'교정·교열 (외주)',v:'46만원',b:null},{l:'본문 편집디자인',v:'42만원',b:'half'},{l:'표지 디자인',v:'30만원',b:'half'},{l:'인쇄 4도 200부',v:'160~200만원',b:'real'},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 307만원',b:null}]},
-      {soft:{g:498,o:307},hard:{g:658,o:434},breakG:[{l:'교정·교열',v:'약 91만원'},{l:'본문 편집디자인',v:'90~120만원'},{l:'표지 디자인',v:'40~60만원'},{l:'인쇄·제본 200부',v:'130~160만원'},{l:'마진 30%',v:'90~120만원'},{l:'합계',v:'약 498만원'}],breakO:[{l:'교정·교열 (외주)',v:'91만원',b:null},{l:'본문 편집디자인',v:'63만원',b:'half'},{l:'표지 디자인',v:'30만원',b:'half'},{l:'인쇄·제본 200부',v:'135~165만원',b:null},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 307만원',b:null}]},
-      {soft:{g:648,o:446},hard:{g:808,o:555},breakG:[{l:'교정·교열',v:'약 91만원'},{l:'본문 편집디자인',v:'90~120만원'},{l:'표지 디자인',v:'40~60만원'},{l:'인쇄 4도 200부',v:'280~320만원'},{l:'마진 30%',v:'130~160만원'},{l:'합계',v:'약 648만원'}],breakO:[{l:'교정·교열 (외주)',v:'91만원',b:null},{l:'본문 편집디자인',v:'63만원',b:'half'},{l:'표지 디자인',v:'30만원',b:'half'},{l:'인쇄 4도 200부',v:'280~320만원',b:'real'},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 446만원',b:null}]},
-      {soft:{g:657,o:401},hard:{g:837,o:549},breakG:[{l:'교정·교열',v:'약 137만원'},{l:'본문 편집디자인',v:'120~160만원'},{l:'표지 디자인',v:'40~60만원'},{l:'인쇄·제본 200부',v:'170~210만원'},{l:'마진 30%',v:'115~150만원'},{l:'합계',v:'약 657만원'}],breakO:[{l:'교정·교열 (외주)',v:'137만원',b:null},{l:'본문 편집디자인',v:'84만원',b:'half'},{l:'표지 디자인',v:'30만원',b:'half'},{l:'인쇄·제본 200부',v:'175~215만원',b:null},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 401만원',b:null}]},
-      {soft:{g:897,o:646},hard:{g:1077,o:720},breakG:[{l:'교정·교열',v:'약 137만원'},{l:'본문 편집디자인',v:'120~160만원'},{l:'표지 디자인',v:'40~60만원'},{l:'인쇄 4도 200부',v:'400~450만원'},{l:'마진 30%',v:'185~220만원'},{l:'합계',v:'약 897만원'}],breakO:[{l:'교정·교열 (외주)',v:'137만원',b:null},{l:'본문 편집디자인',v:'84만원',b:'half'},{l:'표지 디자인',v:'30만원',b:'half'},{l:'인쇄 4도 200부',v:'400~450만원',b:'real'},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 646만원',b:null}]},
-    ]
-  },
-  picture:{
-    tabs:[{l:'32p',c:'color'},{l:'48p',c:'color'},{l:'64p',c:'color'}],
-    spec:'A4 210×297mm / 스노우 120g 내지 4도 컬러 / 스노우 250g 표지 / 양장(하드커버) / 200부',
-    items:[
-      {hard:{g:550,o:378},breakG:[{l:'편집디자인 (32p)',v:'120~150만원'},{l:'표지 디자인',v:'50~70만원'},{l:'인쇄 4도 A4 200부',v:'200~230만원'},{l:'양장 제본',v:'80~100만원'},{l:'마진 30%',v:'120~140만원'},{l:'합계',v:'약 550만원'}],breakO:[{l:'편집디자인 (32p)',v:'81만원',b:'half'},{l:'표지 디자인',v:'36만원',b:'half'},{l:'인쇄 4도 A4 200부',v:'200~230만원',b:'real'},{l:'양장 제본',v:'80~100만원',b:null},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 378만원',b:null}]},
-      {hard:{g:700,o:484},breakG:[{l:'편집디자인 (48p)',v:'150~180만원'},{l:'표지 디자인',v:'50~70만원'},{l:'인쇄 4도 A4 200부',v:'270~310만원'},{l:'양장 제본',v:'80~100만원'},{l:'마진 30%',v:'155~175만원'},{l:'합계',v:'약 700만원'}],breakO:[{l:'편집디자인 (48p)',v:'99만원',b:'half'},{l:'표지 디자인',v:'36만원',b:'half'},{l:'인쇄 4도 A4 200부',v:'270~310만원',b:'real'},{l:'양장 제본',v:'80~100만원',b:null},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 484만원',b:null}]},
-      {hard:{g:880,o:609},breakG:[{l:'편집디자인 (64p)',v:'180~220만원'},{l:'표지 디자인',v:'50~70만원'},{l:'인쇄 4도 A4 200부',v:'330~380만원'},{l:'양장 제본',v:'80~100만원'},{l:'마진 30%',v:'195~225만원'},{l:'합계',v:'약 880만원'}],breakO:[{l:'편집디자인 (64p)',v:'120만원',b:'half'},{l:'표지 디자인',v:'36만원',b:'half'},{l:'인쇄 4도 A4 200부',v:'330~380만원',b:'real'},{l:'양장 제본',v:'80~100만원',b:null},{l:'운영비 (인쇄 원가 기준)',v:'별도 산출',b:'ops'},{l:'합계',v:'약 609만원',b:null}]},
-    ]
-  }
-};
-
-let cat='general',subIdx=0,chartInst=null;
-
-function bh(b){if(!b)return '';const m={half:['b-half','디자인 40% 할인'],ops:['b-ops','운영비'],acc:['b-acc','영세작가 적립금'],real:['b-real','실비 청구']};const[c,t]=m[b]||[];if(!c)return '';return `<span class="badge ${c}">${t}</span>`;}
-function setCat(c,el){cat=c;subIdx=0;document.querySelectorAll('.cat-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');buildSubs();render();}
-function setSub(i,el){subIdx=i;document.querySelectorAll('.sub-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');render();}
-function buildSubs(){const tabs=D[cat].tabs;document.getElementById('subtabs').innerHTML=tabs.map((t,i)=>`<button class="sub-tab${i===0?' active':''}" onclick="setSub(${i},this)">${t.l}</button>`).join('');}
-
-const EN_STYLE="font-family:'Helvetica Neue',Arial,sans-serif;font-weight:500;font-size:10.5px;letter-spacing:-.02em;text-transform:uppercase;";
-
-function render(){
-  const d=D[cat].items[subIdx],ip=cat==='picture',ic=D[cat].tabs[subIdx].c==='color';
-  document.getElementById('spec-area').innerHTML=`<span class="spec-tag">${D[cat].spec}</span>`;
-  document.getElementById('notice-area').innerHTML=ic
-    ?`<div class="notice warn">⚠ <strong>컬러 인쇄 안내</strong> — 컬러 본문은 인쇄 원가가 전체 비용의 70% 이상을 차지합니다. <strong>인쇄비는 실비 청구</strong>됩니다.${ip?' A4 풀컬러 양장은 동급 소형판 대비 40~60% 원가가 더 높습니다.':''}</div>`
-    :`<div class="notice info" style="display:none"></div>`;
-  let ch='';
-  if(ip){
-    const s=Math.round((1-d.hard.o/d.hard.g)*100);
-    ch=`<div class="sc"><p class="sc-lbl">일반 출판사 (하드)</p><p class="sc-val">${d.hard.g}만원</p><p class="sc-sub">200부 기준</p></div><div class="sc hl"><p class="sc-lbl"><span style="${EN_STYLE}">INTOTHEM BOOKS</span> (하드)</p><p class="sc-val">${d.hard.o}만원</p><p class="sc-sub">${s}% 절감</p></div>`;
-  } else {
-    const ss=Math.round((1-d.soft.o/d.soft.g)*100),sh=Math.round((1-d.hard.o/d.hard.g)*100);
-    ch=`<div class="sc"><p class="sc-lbl">일반 출판사 (소프트)</p><p class="sc-val">${d.soft.g}만원</p><p class="sc-sub">200부 기준</p></div><div class="sc hl"><p class="sc-lbl"><span style="${EN_STYLE}">INTOTHEM BOOKS</span> (소프트)</p><p class="sc-val">${d.soft.o}만원</p><p class="sc-sub">${ss}% 절감</p></div><div class="sc"><p class="sc-lbl">일반 출판사 (하드)</p><p class="sc-val">${d.hard.g}만원</p><p class="sc-sub">200부 기준</p></div><div class="sc hl"><p class="sc-lbl"><span style="${EN_STYLE}">INTOTHEM BOOKS</span> (하드)</p><p class="sc-val">${d.hard.o}만원</p><p class="sc-sub">${sh}% 절감</p></div>`;
-  }
-  document.getElementById('cards').innerHTML=ch;
-  const lb=ip?['하드커버']:['소프트커버','하드커버'],gd=ip?[d.hard.g]:[d.soft.g,d.hard.g],od=ip?[d.hard.o]:[d.soft.o,d.hard.o];
-  if(chartInst)chartInst.destroy();
-  chartInst=new Chart(document.getElementById('mainChart'),{type:'bar',data:{labels:lb,datasets:[{label:'일반 출판사',data:gd,backgroundColor:'rgba(154,154,144,.25)',borderColor:'#9a9a90',borderWidth:1.5},{label:'INTOTHEM BOOKS',data:od,backgroundColor:'rgba(74,138,96,.2)',borderColor:'#4a8a60',borderWidth:1.5}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.dataset.label}: ${c.parsed.y}만원`}}},scales:{y:{beginAtZero:true,ticks:{callback:v=>v+'만원',font:{size:11},color:'#9a9a90'},grid:{color:'rgba(26,26,24,.06)'},border:{display:false}},x:{ticks:{font:{size:12},color:'#5a5a54'},grid:{display:false},border:{display:false}}}}});
-  const rG=d.breakG.map(r=>`<div class="brow"><span>${r.l}</span><div class="br-r"><span>${r.v}</span></div></div>`).join('');
-  const rO=d.breakO.map(r=>`<div class="brow"><span>${r.l}</span><div class="br-r"><span>${r.v}</span>${bh(r.b)}</div></div>`).join('');
-  document.getElementById('breakdown').innerHTML=`<div class="bx"><p class="bx-t g">일반 출판사</p>${rG}</div><div class="bx"><p class="bx-t i">INTOTHEM BOOKS</p>${rO}</div>`;
-  document.getElementById('fundbox').innerHTML='';
-}
-
 function setToggle(id,idx){
   const btns=document.getElementById(id).querySelectorAll('button');
   btns.forEach((b,i)=>b.classList.toggle('on',i===idx));
@@ -581,58 +470,29 @@ function setToggle(id,idx){
 }
 function getToggle(id){const btns=document.getElementById(id).querySelectorAll('button');for(let i=0;i<btns.length;i++)if(btns[i].classList.contains('on'))return i;return 0;}
 
-const SERVICE_COMPARE={general:[100,200,300],picture:[32,48,64]};
-let serviceCat='general',serviceIdx=0,serviceChart=null;
-function setServiceCat(catName,el){serviceCat=catName;serviceIdx=0;document.querySelectorAll('.cat-row .cat-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');buildServiceSubs();renderServiceComparison();}
-function setServiceSub(i,el){serviceIdx=i;document.querySelectorAll('#service-subtabs .sub-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');renderServiceComparison();}
-function buildServiceSubs(){document.getElementById('service-subtabs').innerHTML=SERVICE_COMPARE[serviceCat].map((p,i)=>`<button class="sub-tab${i===serviceIdx?' active':''}" onclick="setServiceSub(${i},this)">${p}p</button>`).join('');}
-function renderServiceComparison(){
-  const pages=SERVICE_COMPARE[serviceCat][serviceIdx];
-  const proof=Math.round(pages*650*7/10000);
-  const designMarket=serviceCat==='picture'?Math.round(pages*0.8+30):Math.round(pages*0.45+25);
-  const designIntothem=Math.round(designMarket*0.6);
-  const coverMarket=50,coverIntothem=30;
-  const marketMargin=Math.round((proof+designMarket+coverMarket)*0.3);
-  const marketTotal=proof+designMarket+coverMarket+marketMargin;
-  const ops=Math.max(15,Math.round((designIntothem+coverIntothem)*0.2));
-  const intothemTotal=proof+designIntothem+coverIntothem+ops;
-  const saving=Math.round((1-intothemTotal/marketTotal)*100);
-  document.getElementById('service-cards').innerHTML=`<div class="sc"><p class="sc-lbl">일반 출판사</p><p class="sc-val">${marketTotal}만원</p><p class="sc-sub">인쇄비 제외</p></div><div class="sc hl"><p class="sc-lbl"><span style="${EN_STYLE}">INTOTHEM BOOKS</span></p><p class="sc-val">${intothemTotal}만원</p><p class="sc-sub">${saving}% 절감 · 인쇄비 제외</p></div>`;
-  if(serviceChart)serviceChart.destroy();
-  serviceChart=new Chart(document.getElementById('serviceChart'),{type:'bar',data:{labels:['제작 서비스'],datasets:[{label:'일반 출판사',data:[marketTotal],backgroundColor:'rgba(154,154,144,.25)',borderColor:'#9a9a90',borderWidth:1.5},{label:'INTOTHEM BOOKS',data:[intothemTotal],backgroundColor:'rgba(74,138,96,.2)',borderColor:'#4a8a60',borderWidth:1.5}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.dataset.label}: ${c.parsed.y}만원 (인쇄비 제외)`}}},scales:{y:{beginAtZero:true,ticks:{callback:v=>v+'만원',font:{size:11},color:'#9a9a90'},grid:{color:'rgba(26,26,24,.06)'},border:{display:false}},x:{ticks:{font:{size:12},color:'#5a5a54'},grid:{display:false},border:{display:false}}}}});
-  const marketRows=[['교정·교열',proof+'만원'],['편집·디자인',designMarket+'만원'],['표지 디자인',coverMarket+'만원'],['마진 30%',marketMargin+'만원'],['제작비 합계',marketTotal+'만원']];
-  const intothemRows=[['교정·교열 (외주)',proof+'만원'],['편집·디자인',designIntothem+'만원'],['표지 디자인',coverIntothem+'만원'],['운영비',ops+'만원'],['제작비 합계',intothemTotal+'만원']];
-  const rows=a=>a.map((r,i)=>`<div class="brow"><span>${r[0]}</span><div class="br-r"><span>${r[1]}</span>${i===a.length-1?'':r[0]==='편집·디자인'?bh('half'):''}</div></div>`).join('');
-  document.getElementById('service-breakdown').innerHTML=`<div class="bx"><p class="bx-t g">일반 출판사</p>${rows(marketRows)}</div><div class="bx"><p class="bx-t i">INTOTHEM BOOKS</p>${rows(intothemRows)}</div>`;
-}
-
 function calcEst(){
   const format=document.getElementById('e-format').value;
-  const pages=parseInt(document.getElementById('e-pages').value)||200;
-  const doProof=getToggle('e-proof')===0;
-  const doDesign=getToggle('e-design')===0;
-  const doCover=getToggle('e-cover')===0;
-  const proofCost=doProof?Math.round(pages*650*7/10000):0;
-  let designMarket=format==='picture'?Math.round(pages*0.8+30):Math.round(pages*0.45+25);
-  const designCost=doDesign?Math.round(designMarket*0.6):0;
-  const coverMarket=50;
-  const coverCost=doCover?30:0;
-  const opsCost=Math.max(15,Math.round((designCost+coverCost)*0.2));
-  const total=proofCost+designCost+coverCost+opsCost;
-  const marketSubtotal=proofCost+designMarket+coverMarket;
-  const marketMargin=Math.round(marketSubtotal*0.3);
-  const marketTotal=marketSubtotal+marketMargin;
-  const savePct=Math.round((1-total/marketTotal)*100);
-  const gRows=[{l:'교정·교열',v:proofCost},{l:'편집·디자인',v:Math.round(designMarket)},{l:'표지 디자인',v:coverMarket},{l:'마진 30%',v:marketMargin},{l:'제작비 합계',v:marketTotal,total:true}];
-  document.getElementById('e-rows-g').innerHTML=gRows.map(r=>r.total?`<div class="est-row-g"><span>합계</span><span>${r.v}만원</span></div>`:r.zero?`<div class="est-row-g" style="opacity:.4;text-decoration:line-through"><span>${r.l}</span><span>—</span></div>`:`<div class="est-row-g"><span>${r.l}</span><span>${r.v}만원</span></div>`).join('');
-  const iRows=[{l:'교정·교열',v:proofCost,zero:!doProof,note:doProof?'외주 실비':'직접 진행'},{l:'편집·디자인',v:designCost,zero:!doDesign,note:doDesign?'40% 할인':'직접 진행'},{l:'표지 디자인',v:coverCost,zero:!doCover,note:doCover?'시장가 50만원 기준':'직접 진행'},{l:'운영비',v:opsCost,note:'디자인 비용의 20%·최소 15만원'},{l:'제작비 합계',v:total,total:true}];
-  document.getElementById('e-rows-i').innerHTML=iRows.map(r=>{if(r.total)return `<div class="est-row-i"><span>합계 <span class="est-saving">${savePct}% 절감</span></span><span>${r.v}만원</span></div>`;if(r.zero)return `<div class="est-row-i zero"><span>${r.l} <span style="font-size:10px;text-decoration:none">(${r.note})</span></span><span>—</span></div>`;return `<div class="est-row-i"><span>${r.l}${r.note?` <span style="font-size:10px;opacity:.7">(${r.note})</span>`:''}</span><span>${r.v}만원</span></div>`;}).join('');
-  document.getElementById('e-note').innerHTML=`· 위 금액은 교정·교열과 디자인, 운영비 등 제작 서비스만 계산한 참고용 예상 금액입니다.<br>· 운영비는 편집·디자인과 표지 디자인 비용 합계의 20%이며, 최소 15만원이 적용됩니다.<br>· 인쇄·제본비는 포함되지 않으며, 사양 확정 후 실제 인쇄소 견적으로 별도 안내드립니다.<br>· 표지 디자인은 기본 디자인 기준 30만원이며, 별도 일러스트·촬영·유료 이미지 비용은 추가됩니다.<br>· 정확한 제작비는 원고 접수 후 안내드립니다.`;
+  const pages=Number(document.getElementById('e-pages').value);
+  const photoPages=Number(document.getElementById('e-photo').value);
+  const doProof=getToggle('e-proof')===0,doDesign=getToggle('e-design')===0,doCover=getToggle('e-cover')===0;
+  const valid=Number.isInteger(pages)&&pages>=1&&pages<=500&&Number.isInteger(photoPages)&&photoPages>=0&&photoPages<=pages;
+  const target=document.getElementById('e-rows-i');
+  const note=document.getElementById('e-note');
+  if(format!=='general'||!valid){target.innerHTML='<div class="est-row-i"><span>예상 금액</span><span>입력 확인 또는 별도 상담</span></div>';note.textContent=format!=='general'?'동화책 등 다른 판형은 작업 범위를 확인한 뒤 안내합니다.':'페이지 수와 사진 쪽수를 확인해 주세요. 사진 쪽수는 전체 쪽수보다 클 수 없습니다.';return;}
+  const proof=doProof?Math.round(910000*pages/200):0;
+  const design=doDesign?Math.round(630000*pages/200):0;
+  const photo=doDesign?photoPages*1800:0;
+  const cover=doCover?300000:0;
+  const ops=Math.max(150000,Math.round((design+photo+cover)*0.2));
+  const fmt=n=>new Intl.NumberFormat('ko-KR').format(n)+'원';
+  const rows=[['교정·교열 (외주 실비 예시)',proof],['본문 편집디자인',design],['사진 본문 작업',photo],['표지 디자인',cover],['운영비',ops],['합계 · 부가세 별도',proof+design+photo+cover+ops]];
+  target.innerHTML=rows.map(([label,value])=>`<div class="est-row-i"><span>${label}</span><span>${fmt(value)}</span></div>`).join('');
+  note.innerHTML='· 신국판 200쪽 텍스트 중심 예시를 기준으로 계산합니다. 다른 쪽수는 비례 계산한 참고값이며 최종 견적은 원고 확인 후 안내합니다.<br>· 저자가 선별한 사진이 들어간 쪽당 1,800원이며 기본 배치와 간단한 밝기·색감 조정이 포함됩니다. 직접 디자인을 선택하면 사진 작업비는 계산하지 않습니다.<br>· 운영비는 사진 작업비를 포함한 디자인비의 20%, 최소 15만원입니다.<br>· 부가세, 인쇄·제본비, 전자책 변환비는 별도입니다. 사진 복원·합성 및 복잡한 화보형 편집은 별도 협의합니다.';
 }
 
 function toggleFaq(el){const item=el.parentElement;const wasOpen=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!wasOpen)item.classList.add('open');}
 
-buildServiceSubs();renderServiceComparison();calcEst();
+calcEst();
 </script>
 </body>
 </html>
